@@ -16,12 +16,20 @@ Whenever working with Breach, you must have Chromium and NodeJS checked out at t
 
 ## Getting the Code
 
+#### Prerequesites
+
+We need the Chromium `depot_tools` to work with Chromium source code. Please refer to [Chromium: Install depot_tools](http://dev.chromium.org/developers/how-tos/install-depot-tools) for more informations.
+
+1. clone `https://chromium.googlesource.com/chromium/tools/depot_tools.git` in a directory of your choice.
+2. add `depot_tools` to your `PATH`: ``export PATH="$PATH":`pwd`/depot_tools``
+3. you can update your `.bashrc` file to avoid adding it to the `PATH` each time you need it
+
 #### Get Chrome Source Code
 
 Please refer to [Chromium: Get The Code](http://dev.chromium.org/developers/how-tos/get-the-code) for more informations about checking out Chromium. We're using the git workflow.
 
 1. `mkdir chromium && cd chromium`
-2. `gclient config http://git.chromium.org/chromium/src.git --git-deps` (this process can take some time...)
+2. `gclient config http://git.chromium.org/chromium/src.git --git-deps` (this may take some time)
 
 A new `src/` directory should have been checked out in your `chromium` directory.
 
@@ -54,9 +62,23 @@ Your tree is now ready for work!
 
 ## Building Breach
 
-We rely on Chromium cross-platform build tools (specifically, gyp). Please refer to [Chromium: Linux Build Instructions](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions) or [Chromium: Mac Build Instructions](https://code.google.com/p/chromium/wiki/MacBuildInstructions) for more informations.
+We rely on Chromium cross-platform build tools (more specifically, `gyp`). Please refer to [Chromium: Linux Build Instructions](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions) or [Chromium: Mac Build Instructions](https://code.google.com/p/chromium/wiki/MacBuildInstructions) for more informations.
 
-### Generate Build files
+Additionally we use `ninja` as our build system. See [Chromium: Ninja Build](https://code.google.com/p/chromium/wiki/NinjaBuild) for more informations.
 
-1. in `src/`, `build/gyp_chromium 
+#### Prerequesites
 
+1. run `src/build/install-build-deps.sh`
+2. add `export GYP_GENERATORS='ninja'` to your `PATH`
+3. you can update your `.bashrc` file to avoid adding it to the `PATH` each time you build
+
+#### Generate Build files
+
+1. in `src/`, run `build/gyp_chromium breach/breach.gyp`
+2. in `src/third_party/node`, run `configure`
+
+This generates all the files needed to build Breach (ninja, Makefile, XCode, ...) depending on your platform and configuration.
+
+#### Build
+
+1. in `src/`, run `ninja -C out/Debug breach -j1` (this may take some time)
