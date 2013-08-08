@@ -1,4 +1,4 @@
-Breach is based on both Chromium (Content API) and NodeJS, two very active opensource projects. The amount of modification of each of those code base needed to build Breach is relatively low, for that reason we do not maintain full branches of these trees specific to Breach but rather two simple patches that need to be applied before building Breach.
+Breach is based on both Chromium (Content API) and NodeJS, two very active opensource projects. The amount of modifications on each of these repositories needed to build Breach is relatively low, for that reason we do not maintain full branches of these trees specific to Breach but rather two simple patches that need to be applied before building Breach.
 
 ## The DEPS Directory
 
