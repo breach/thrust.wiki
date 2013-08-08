@@ -14,6 +14,13 @@ node.patch
 
 Whenever working with Breach, you must have Chromium and NodeJS checked out at the revisions specified in the DEPS directory of the Breach revision you're working on.
 
+## Getting the Code
+
 ### Get Chrome Source Code
-Please refer to (Chromium: Get The Code)[http://dev.chromium.org/developers/how-tos/get-the-code] for more informations about checking out Chromium.
-1- gclient 
+
+Please refer to [Chromium: Get The Code](http://dev.chromium.org/developers/how-tos/get-the-code) for more informations about checking out Chromium. We're using the git workflow.
+
+1- `mkdir chromium && cd chromium`
+2- `gclient config http://git.chromium.org/chromium/src.git --git-deps`
+this process can take some time...
+
