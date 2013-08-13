@@ -75,7 +75,7 @@ Additionally we use `ninja` as our build system. See [Chromium: Ninja Build](htt
 #### Generate Build files
 
 1. in `src/`, run `build/gyp_chromium breach/breach.gyp`
-2. in `src/third_party/node`, run `configure`
+2. in `src/third_party/node`, run `./configure` or `./configure --ninja --dest-cpu ia32` on OSX
 
 This generates all the files needed to build Breach (ninja, Makefile, XCode, ...) depending on your platform and configuration.
 
