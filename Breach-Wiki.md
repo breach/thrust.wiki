@@ -1,5 +1,3 @@
-Welcome to the breach wiki!
-
 ### General Information on Breach
 
 - [Breach Objectives](https://github.com/spolu/breach/wiki/Breach-Objectives)
