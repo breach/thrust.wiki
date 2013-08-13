@@ -1,3 +1,5 @@
+Breach wants to be the new Browser for the Web power-users. **Simple** (minimal but not minimalist), **New** (because the tabbed navigation one-size fits all does not cut it anymore for today's Web), and **Hackable** (users should be empowered with the ability to easily change or extend the behavior of their browser).
+
 ### The Scriptable Browser
 
 The major objective of Breach is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking, instead of relying on a large, monolithic, and very hard to maintain or hack C++ codebase)
