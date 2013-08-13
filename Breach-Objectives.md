@@ -19,5 +19,4 @@ The most user-oriented goal of Breach is probably to provide a solution to what 
 We believe that the periodic table issue is due to an overuse of the tabs for most browsers power-users. Tabs where introduced in a time when you would surf only a couple of website for a limited amount of time (online) and literally shutdown your computer later on. Today, computers are always on, almost never restarted, and always connected. A new navigation paradigm needs to be introduced to better suit the needs of today's browsers power users.
 
 
-
-### Synchronized Sessions
+### Sessions, Recoverable & Synchronized
