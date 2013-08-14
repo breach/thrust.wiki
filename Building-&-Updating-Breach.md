@@ -82,3 +82,26 @@ This generates all the files needed to build Breach (ninja, Makefile, XCode, ...
 #### Build
 
 1. in `src/`, run `ninja -C out/Debug breach -j1` (this may take some time)
+
+## Updating Breach
+
+As described above, to update Breach, you first need to update the breach tree and then update `node` and `chromium` to the HEADs and patches specified in the `DEPS` directory.
+
+First, make sure that you haven't altered any file in `node/` or any `chromium` subdirectory as the following process will erase them.
+
+#### Update `src/breach/`
+
+In `src/breach/`:
+
+1.  pull master (or another branch) `git pull origin master`
+
+#### Update `src/third_party/node/`
+
+In `src/third_party/node/`:
+
+1. revert all files with: `git reset --hard HEAD`
+2. update the repository: `git pull origin master`
+3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../breach/DEPS/node.HEAD```
+4. apply the associated patch: `git apply ../../breach/DEPS/node.patch`
+
+#### Update `src/`
