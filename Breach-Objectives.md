@@ -2,9 +2,9 @@ Most of what today's web-browsers are dates back to the introduction of the tabb
 
 Breach wants to be the new Browser and more importantly the Experimentation Platform for the today's Web power-users. 
 
-- **Challenging** (Challenge every assumptions we have about web browsing)
-- **Simple** (Minimal but not minimalist, always intuitive)
-- **Hackable** (Empower users with the ability to easily change or extend the behavior of their browser)
+- **Challenging** Challenge every assumptions we have about web browsing
+- **Simple** Minimal but not minimalist, always intuitive
+- **Hackable** Empower users with the ability to easily change or extend the behavior of their browser
 
 This vision translates in three first concrete objectives for the first version of Breach:
 
