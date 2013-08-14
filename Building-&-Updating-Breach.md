@@ -105,3 +105,9 @@ In `src/third_party/node/`:
 4. apply the associated patch: `git apply ../../breach/DEPS/node.patch`
 
 #### Update `src/`
+
+#### Regenerate your build files
+
+In `src/`
+
+1. run `build/gyp_chromium breach/breach.gyp`
