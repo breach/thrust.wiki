@@ -1,12 +1,12 @@
-Most of what today's web-browsers are dates back to the introduction of the tabbed navigation in 1997 ([Wikipedia: Tab (GUI)](http://en.wikipedia.org/wiki/Tab_(GUI)). At this time, we restarted our computers, the closest thing to a smartphone we had was the Apple Newton, and we were "online" only for a couple of minutes through dial-up connections. Despite these major contextual shifts, this legacy approach to web-browsing was never challenged. We believe it simply does not cut it anymore for today's Web, it's time to experiment with new concepts.
+Most of what today's web-browsers are dates back to the introduction of the tabbed browsing in 1997 ([Wikipedia: Tab (GUI)](http://en.wikipedia.org/wiki/Tab_(GUI)). At this time, we restarted our computers, the closest thing to a smartphone we had was the Apple Newton, and we were "online" only for a couple of minutes through dial-up connections. Despite these major contextual shifts, this legacy approach to web-browsing was never challenged. We believe it simply does not cut it anymore for today's Web where the browser is always on, always connected. It's time to experiment with new concepts.
 
-Breach wants to be the new Browser and more importantly Experimentation Platform for the today's Web power-users. 
+Breach wants to be the new Browser and more importantly the Experimentation Platform for the today's Web power-users. 
 
-- **New** (Challenge every assumptions we have about web browsing)
-- **Simple** (Minimal but not minimalist)
+- **Challenging** (Challenge every assumptions we have about web browsing)
+- **Simple** (Minimal but not minimalist, always intuitive)
 - **Hackable** (Empower users with the ability to easily change or extend the behavior of their browser)
 
-This vision translates in three first concrete objectives:
+This vision translates in three first concrete objectives for the first version of Breach:
 
 ### The Scriptable Browser
 
@@ -30,3 +30,4 @@ We believe that the periodic table issue is due to an overuse of the tabs for mo
 
 
 ### Sessions, Recoverable & Synchronized
+
