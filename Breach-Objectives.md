@@ -1,4 +1,14 @@
-Breach wants to be the new Browser for the Web power-users. **Simple** (minimal but not minimalist), **New** (because the tabbed navigation one-size fits all does not cut it anymore for today's Web), and **Hackable** (users should be empowered with the ability to easily change or extend the behavior of their browser).
+Because the tabbed navigation was introduced in 1997 and was never challenged since then.
+Because the current one-size fits all does not cut it anymore for today's Web.
+Because we can afford some innovation the "big ones" cannot afford some innovations 
+
+Breach wants to be the Browser for the Web power-users. 
+
+- **New** (Challenge every assumptions we have about web browsing)
+- **Simple** (Minimal but not minimalist)
+- **Hackable** (Empower users with the ability to easily change or extend the behavior of their browser)
+
+This vision translates in three first concrete objectives:
 
 ### The Scriptable Browser
 
