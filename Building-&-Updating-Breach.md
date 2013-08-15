@@ -101,7 +101,7 @@ In `src/third_party/node/`:
 
 1. revert all files with: `git reset --hard HEAD`
 2. update the repository: `git pull origin master`
-3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../breach/DEPS/node.HEAD```
+3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../breach/DEPS/node.HEAD` ``
 4. apply the associated patch: `git apply ../../breach/DEPS/node.patch`
 
 #### Update `src/`
