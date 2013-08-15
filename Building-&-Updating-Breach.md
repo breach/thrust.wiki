@@ -1,15 +1,13 @@
-1. Breach is based on both Chromium (Content API) and NodeJS, two very active opensource projects. The amount of modifications on each of these repositories needed to build Breach is relatively low, for that reason we do not maintain full branches of these trees specific to Breach but rather two simple patches that need to be applied before building Breach.
+1. Breach is based on both Chromium (Content API) and Node.JS, two very active opensource projects. To be able to properly integrate these two projects, we have to apply a few modifications to each. To keep track of these modifications, we use a patch for the `chromium` repository (as we only alter a few files) and a specific forked branch for `node`.
 
 ## The DEPS Directory
 
-Applying patches is less powerful than maintaining a separate branch, for that reason, they need to be applied of specific revisions. The advantage is that they are easy to keep track of and very lightweight. Additionally the code of Breach relies on a set of API that may change over time, so a state of the source code is always contextual to the revision of Chromium and NodeJS.
-
-The DEPS Directory exists for these reasons. It maintains a set of revision and patches needed to build the current state of the source code:
+The source code of Breach being valid only in the context of `chromium` and `node`, for any given version of Breach we need to be able to know which commit to checkout in both repositories. The DEPS Directory exists for this reason. It maintains a set of revision and patches needed to build the current state of the source code:
 ```
-chromium.HEAD
-chromium.patch
-node.HEAD
-node.patch
+chromium.HEAD    # the commit to use for `chromium`
+chromium.patch   # the patch to apply there
+node_breach.HEAD # the commit to use for breach branch of `node`
+node.HEAD        # used internally to know on which commit of `node` the `breach` branch is based
 ```
 
 Whenever working with Breach, you must have Chromium and NodeJS checked out at the revisions specified in the DEPS directory of the Breach revision you're working on.
@@ -27,6 +25,7 @@ We need the Chromium `depot_tools` to work with Chromium source code. Please ref
 #### Get Chrome Source Code
 
 Please refer to [Chromium: Get The Code](http://dev.chromium.org/developers/how-tos/get-the-code) for more informations about checking out Chromium. We're using the git workflow.
+node.patch
 
 1. `mkdir chromium && cd chromium`
 2. `gclient config http://git.chromium.org/chromium/src.git --git-deps` (this may take some time)
@@ -35,7 +34,7 @@ A new `src/` directory should have been checked out in your `chromium` directory
 
 #### Get NodeJS Source Code
 
-1. clone `https://github.com/joyent/node.git` in `src/third_party/`
+1. in `src/third_party/` run `git clone -b breach https://github.com/spolu/node.git`
 
 #### Get Breach Source Code
 
@@ -52,13 +51,7 @@ You must be at the correct revision indicated in `breach/DEPS/chromium.HEAD` for
 
 1. in `src/`, `git apply breach/DEPS/chromium.patch`
 
-#### Apply the Patches on NodeJS
-
-You must be at the correct revision indicated in `breach/DEPS/node.HEAD` for this to work.
-
-1. in `third_party/node/`, `git apply ../../breach/DEPS/node.patch`
-
-Your tree is now ready for work!
+*Your tree is now ready for work!*
 
 ## Building Breach
 
@@ -87,7 +80,7 @@ This generates all the files needed to build Breach (ninja, Makefile, XCode, ...
 
 As described above, to update Breach, you first need to update the breach tree and then update `node` and `chromium` to the HEADs and patches specified in the `DEPS` directory.
 
-First, make sure that you haven't altered any file in `node/` or any `chromium` subdirectory as the following process will erase them.
+First, make sure that you haven't altered any file in the `src/third_party/node/` or `src/` subdirectories as the following process will erase them.
 
 #### Update `src/breach/`
 
@@ -99,12 +92,14 @@ In `src/breach/`:
 
 In `src/third_party/node/`:
 
-1. revert all files with: `git reset --hard HEAD`
-2. update the repository: `git pull origin master`
-3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../breach/DEPS/node.HEAD` ``
-4. apply the associated patch: `git apply ../../breach/DEPS/node.patch`
+1. fetch the `breach` branch objects: `git fetch origin breach`
+3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../breach/DEPS/node_breach.HEAD` ``
 
 #### Update `src/`
+
+1. revert all files with: `git reset --hard HEAD`
+2. in `src/`, ``gclient sync -r `cat breach/DEPS/chromium.HEAD`
+3. in `src/`, `git apply breach/DEPS/chromium.patch`
 
 #### Regenerate your build files
 
