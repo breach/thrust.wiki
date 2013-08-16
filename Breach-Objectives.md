@@ -24,7 +24,7 @@ In its current version, Breach's ExoBrowser does not directly exposes the render
 
 As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API, Breach being only one possible implementation of it. Our current implementation of Breach helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interesting in hacking their browser, and foster innovation in the browser space.
 
-*Don't get us wrong, we love C++. But, Javascript, with all its drawbacks and dangers, is just a better fit for rapid prototyping. At the end, we hope this approach will inspire others to come up with new innovative browser features.*
+*Don't get us wrong, we love C++. But, Javascript, with all its drawbacks and dangers, is just a better fit for rapid prototyping.*
 
 ### Stacked Navigation
 
@@ -32,7 +32,7 @@ Building Breach, we set ourselves out to provide a solution to what we call the 
 
 We believe that the periodic table issue is due to an overuse of the tabs for most browsers power-users. Tabs where introduced in a time when you would surf only a couple of website for a limited amount of time (online) and literally shutdown your computer later on. Today, computers are always on, almost never restarted, and always connected. A new navigation paradigm needs to be introduced to better suit the needs of today's browsers power users.
 
-
+The solution we would like to experiment with in the first version of Breach is called  **Stacked Navigation**. The Stacked Navigation really is a merge of today's tabs and browsing history. It is a continuously growing list of pages you interacted with, the most recent ones being at the top. You generally don't access old pages manually but more likely through a search interface. In other words, its a vertical, searchable list of tabs. Only, you cannot close them, and whenever you interact with one, it gets moved to the top of the stack.
 
 ### Longer-term objectives
 
