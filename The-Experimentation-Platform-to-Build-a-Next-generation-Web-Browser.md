@@ -5,7 +5,6 @@ Despite these major contextual shifts, this legacy approach to web-browsing was 
 Breach is a new Browser and more importantly a new Experimentation Platform to build a better Browser for today's Web.
 
 - **Challenging** Challenge every assumptions we have about web browsing
-- **Simple** Minimal but not minimalist, always intuitive
 - **Hackable** Empower users with the ability to easily change or extend the behavior of their browser
 
 This vision translates in two concrete milestones for the first version of Breach, as well as a set of longer-term experiments.
