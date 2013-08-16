@@ -2,13 +2,13 @@ From a user perspective, most of what today's web-browsers are dates back to the
 
 Despite these major contextual shifts, this legacy approach to web-browsing was never challenged. We believe it simply does not cut it anymore for today's Web where the browser is always on, always connected. It's time to experiment with new concepts.
 
-Breach wants to be the new Browser and more importantly the Experimentation Platform for the today's Web power-users. 
+Breach is a new Browser and more importantly a new Experimentation Platform to build a better Browser for today's Web.
 
 - **Challenging** Challenge every assumptions we have about web browsing
 - **Simple** Minimal but not minimalist, always intuitive
 - **Hackable** Empower users with the ability to easily change or extend the behavior of their browser
 
-This vision translates in two concrete milestones for the first version of Breach, as well as a set of longer-term objectives.
+This vision translates in two concrete milestones for the first version of Breach, as well as a set of longer-term experiments.
 
 ### The Scriptable Browser
 
@@ -34,7 +34,7 @@ We believe that the periodic table issue is due to an overuse of the tabs for mo
 
 The solution we would like to experiment with in the first version of Breach is called  **Stacked Navigation**. The Stacked Navigation really is a merge of today's tabs and browsing history. It is a continuously growing list of pages you interacted with, the most recent ones being at the top. You generally don't access old pages manually but more likely through a search interface. In other words, its a vertical, searchable list of tabs. Only, you cannot close them, and whenever you interact with one, it gets moved to the top of the stack.
 
-### Longer-term objectives
+### Longer-term experiments
 
 #### Sessions, Recoverable & Synchronized
 
