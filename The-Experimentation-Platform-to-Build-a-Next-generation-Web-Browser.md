@@ -54,7 +54,7 @@ We use web browser for almost everything today. We believe that it would be very
 
 The alpha version of Breach will be available here: Mac OS X - [link to come] / Linux - [link to come]
 
-#### Building from the Source
+#### Building from the Source Code
 
 You can already build the current development version of Breach. Please refer to [Building & Updating Breach](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
 
