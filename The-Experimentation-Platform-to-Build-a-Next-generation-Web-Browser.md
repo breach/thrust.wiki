@@ -1,17 +1,18 @@
 From a user perspective, most of what today's web-browsers are dates back to the introduction of the tabbed browsing in 1997 ([Wikipedia: Tab (GUI)](http://en.wikipedia.org/wiki/Tab_(GUI)). At this time, we restarted our computers, the closest thing to a smartphone we had was the Apple Newton, and we were "online" only for a couple of minutes through dial-up connections. 
 
-Despite these major contextual shifts, this legacy approach to web-browsing was never challenged. We believe it simply does not cut it anymore for today's Web where the browser is always on, always connected. It's time to experiment with new concepts.
+Despite these major contextual shifts, this legacy approach to web-browsing was never challenged. We believe it simply does not cut it anymore for today's Web where the browser is always on, always connected.
 
 Breach is a new Browser and more importantly a new Experimentation Platform to build a better Browser for today's Web.
 
-- **Challenging** Challenge every assumptions we have about web browsing
+- **Free** Open-source, and most importantly freed from any asumptions we have about web browsing
+- **User-Friendly** New but always easy to learn
 - **Hackable** Empower users with the ability to easily change or extend the behavior of their browser
 
 This vision translates in two concrete milestones for the first version of Breach, as well as a set of longer-term experiments.
 
 ### The Scriptable Browser
 
-The major objective of Breach is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking, instead of relying on a large, monolithic, and very hard to maintain or hack C++ codebase)
+The major objective of Breach is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking), instead of relying on a large, monolithic, and very hard to maintain or hack C++ codebase.
 
 Webkit (or Blink), is written in C++ as well as V8 and NodeJS (C/C++ on top of V8). So it's only natural that most of existing browser implementations based on these technologies (or other similar) are naturally done in C++. This means a large amount of asynchronous networking code and native UI code (for each target platform) which is not really easy to tinker with.
 
