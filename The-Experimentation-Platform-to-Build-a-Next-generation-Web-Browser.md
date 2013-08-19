@@ -52,9 +52,15 @@ We use web browser for almost everything today. We believe that it would be very
 
 #### Alpha Version
 
-The alpha version of Breach is available here: Mac OS X - [link to come] / Linux - [link to come]
+The alpha version of Breach will be available here: Mac OS X - [link to come] / Linux - [link to come]
 
-We're currently actively developing Breach. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [breach-dev](https://groups.google.com/forum/#!forum/breach-dev).
+#### Building from the Source
+
+You can already build the current development version of Breach. Please refer to [Building & Updating Breach](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
+
+#### Getting Invovled
+
+We're currently actively developing Breach. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [breach-dev](https://groups.google.com/forum/#!forum/breach-dev) or on IRC (Freenode, #breach).
 
 
 *Once more unto the breach, dear friends, once more...*
