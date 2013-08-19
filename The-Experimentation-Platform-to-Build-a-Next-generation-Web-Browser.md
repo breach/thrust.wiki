@@ -5,7 +5,7 @@ Despite these major contextual shifts, this legacy approach to web-browsing was 
 Breach is a new Browser and more importantly a new Experimentation Platform to build a better Browser for today's Web.
 
 - **Free** Open-source, and most importantly freed from any asumptions we have about web browsing
-- **User-Friendly** New but always easy to learn
+- **Usable** Disruptive but only if it's easy to use and easy to learn
 - **Hackable** Empower users with the ability to easily change or extend the behavior of their browser
 
 This vision translates in two concrete milestones for the first version of Breach, as well as a set of longer-term experiments.
