@@ -98,7 +98,7 @@ In `src/third_party/node/`:
 #### Update `src/`
 
 1. revert all files with: `git reset --hard HEAD`
-2. in `src/`, ``gclient sync -r `cat breach/DEPS/chromium.HEAD`
+2. in `src/`, ``gclient sync -r `cat breach/DEPS/chromium.HEAD` ``
 3. in `src/`, `git apply breach/DEPS/chromium.patch`
 
 #### Regenerate your build files
