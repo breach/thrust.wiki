@@ -22,7 +22,7 @@ This means that Exo UI controls are actual web pages (we even use AngularJS for 
 
 In its current version, the ExoBrowser does not directly exposes the rendering engine interfaces to nodeJS but the Chromium Content API (see [Chromium: Content API](http://www.chromium.org/developers/content-module/content-api)) which provides a solid multi-process architecture to build upon.
 
-As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API, Breach being only one possible implementation of it. Our current implementation of Exo helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interesting in hacking their browser, and foster innovation in the browser space.
+As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API, Exo being only one possible implementation of it. Our current implementation of Exo helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interesting in hacking their browser, and foster innovation in the browser space.
 
 *Don't get us wrong, we love C++. But, Javascript, with all its drawbacks and dangers, is just a better fit for rapid prototyping.*
 
@@ -47,12 +47,12 @@ See **Sessions**: https://github.com/spolu/breach/wiki/Exp.2:-Sessions
 
 #### Alpha Version
 
-The alpha version of Breach will be available here: Mac OS X - [link to come] / Linux - [link to come]
+The alpha version of Exo will be available here: Mac OS X - [link to come] / Linux - [link to come]
 
 #### Building from the Source Code
 
-You can already build the current development version of Breach. Please refer to [Building & Updating Breach](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
+You can already build the current development version of Exo. Please refer to [Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
 
 #### Getting Invovled
 
-We're currently actively developing Breach. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [breach-dev](https://groups.google.com/forum/#!forum/breach-dev) or on IRC (Freenode, #breach).
+We're currently actively developing Exo. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [breach-dev](https://groups.google.com/forum/#!forum/breach-dev) or on IRC (Freenode, #exobrowser).
