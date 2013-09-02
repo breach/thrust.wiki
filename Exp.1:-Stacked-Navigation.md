@@ -1,3 +1,6 @@
+**Status**: Under active development
+**Build Availability**: 2013/09/06
+
 Building Breach, we set ourselves out to provide a solution to what we call the "periodic table issue". The periodic table issue arise when you have so many open tabs that you only see the first one or two letter of each tab title (reminiscent of an actual Mendeleev periodic table of elements). In that state, the user has generally lost track of the content of its tabs and at some point, she will in all likelihood, close all her tabs in one batch in order to start a new navigation fresh.
 
 We believe that the periodic table issue is due to an overuse of the tabs for most browsers power-users. Tabs where introduced in a time when you would surf only a couple of website for a limited amount of time (online) and literally shutdown your computer later on. Today, computers are always on, almost never restarted, and always connected. A new navigation paradigm needs to be introduced to better suit the needs of today's browsers power users.
