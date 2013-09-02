@@ -27,7 +27,7 @@ The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additi
 ```
 [Chromium Architecture]
   
-  (Platform)        #   (Implementation)
+  (Platform)        #   (Browser Implementation)
 +----------------+  #  +-----------------------+
 |  Content API   +-----+     Chrome (C++)      |
 +----+-----------+  #  +-----------------------+
@@ -40,6 +40,14 @@ The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additi
 
 [ExoBrowser Architecture]
 
+             (Platform)                  #   (Browser Implementation)
++----------------+ +------------------+  #  +-----------------------+
+|  Content API   +-+ ExoBrowser (C++) |-----+  Web Views (HTML/JS)  |
++----+-----------+ +------------------+  #  +-----------------------+
+     |                     | (API)       #             | (Net)      
++----+---+  +----+ +------------------+  #  +-----------------------+
+| Webkit +--+ v8 +-+ NodeJS           +-----+   Local Server (JS)   |
++--------+  +----+ +------------------+  #  +-----------------------+
 ```
 
 This means that Exo UI controls are actual web pages (we even use AngularJS for most of them) communicating with a local nodeJS server through socket.IO. The NodeJS server has access in Javascript to the low-level ExoBrowser API (see [ExoBrowser JS API Specification](https://github.com/spolu/breach/blob/master/API.md)) to talk to the native platform and rendering engine. This stack is much easier to tinker with and we hope will serve as an invitation to advanced users to customize and enhance the behavior of their browsers. 
