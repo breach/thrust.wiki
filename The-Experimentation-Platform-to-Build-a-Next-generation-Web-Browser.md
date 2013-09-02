@@ -34,7 +34,7 @@ In its current version, the ExoBrowser does not directly exposes the rendering e
 
 As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Exo's experiments as well as Exo itself, are only some possible implementations of it that are very easy to hack with. Our current implementation of Exo's 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
 
-The source code of the first version of the ExoBrowser is available and already powers Exo's 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach)) or can be downloaded as part of Experiment 1.
+The source code of the first version of the ExoBrowser is available and already powers Exo's 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/breach/wiki/Exp.1:-Stacked-Navigation))
 
 ### Experiments
 
@@ -44,19 +44,21 @@ This is a non-exhaustive list of experiments for Exo that we'd like to build on 
 
 The Stacked Navigation is an attempt to solve the issues that arise when you open too many tables. The Stacked Navigation is somewhere between today's tabs and browsing history. It is a vertical list of pages you interacted with, the most recent ones being at the top. 
 
-See **Stacked Navigation**: https://github.com/spolu/breach/wiki/Exp.1:-Stacked-Navigation
+See [Exp.1: Stacked Navigation](https://github.com/spolu/breach/wiki/Exp.1:-Stacked-Navigation)
 
 #### Synchronized Sessions
 
 A session is the ability to save and restore as well as have multiple independent instances of the entire state of the browser (navigation, history, cookies). Additionally we would like to explore the synchronization of these sessions (cookies included) across devices.
 
-See **Sessions**: https://github.com/spolu/breach/wiki/Exp.2:-Sessions
+See [Exp.2: Sessions](https://github.com/spolu/breach/wiki/Exp.2:-Sessions)
 
 ### Conclusion
 
+We're very excited by the possibilities opened by the ExoBrowser. We've already used it quite extensively working on Exo's first experiment and we are very pleased with how it helped us create a fully custom Browser from scratch and how easy it is to modify the behaviour of the resulting browser. We hope it will get some people excited as well, and play a role as enabler for them to customize or build entire new browsing experiences.
+
 #### Building from the Source Code
 
-You can already build the current development version of Exo. Please refer to [Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
+You can already build the current development version of the ExoBrowser. Please refer to [Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
 
 #### Getting Invovled
 
