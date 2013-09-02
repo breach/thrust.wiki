@@ -10,29 +10,35 @@ Exo is a new Browser and more importantly a new Experimentation Platform to buil
 
 Before releasing Exo as a full-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
 
-- *Experiment 1*: [Stacked Navigation](#### Stacked Navigation)
-- *Experiment 2*: [Synchronized Sessions](#### Synchronized Sessions)
+- *Experiment 1*: [Stacked Navigation](https://github.com/spolu/breach/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#stacked-navigation)
+- *Experiment 2*: [Synchronized Sessions](https://github.com/spolu/breach/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#dynchronized-sessions)
 
-Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. To make this possible, we realized early on that we needed a proper testbed to try out concepts, iterate and validate them easily. Using platform-specific UI frameworks and C++ code was probably not going to cut it. So we came up with the concept of the  **Scriptable Browser**, we call it the *ExoBrowser*. 
+Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. To make this possible, we realized early on that we needed a proper testbed to try out concepts, iterate and validate them easily. Using platform-specific UI frameworks and C++ code was probably not going to cut it. So we came up with the concept of the **Scriptable Browser** which is one of Exo central innovation. We call it the *ExoBrowser*. 
 
 
 ### The Scriptable Browser
 
 The first major objective of Exo is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking).
 
-The basic motivation behind the ExoBrowser is the realization that, building a browser, we have at our disposal a Javascript Engine as well as an HTML Rendering engine. So why should we go through the trouble of building the browser using C++? Why not "bootstrap" it and built it out of its own available technologies? That's exactly what the ExoBrowser wants to enable.
+The basic motivation behind the ExoBrowser is the realization that, building a browser, we have at our disposal a Javascript Engine as well as an HTML Rendering engine. So why should we go through the trouble of building the browser itself using C++? Why not "bootstrap" it and built it out of its own available technologies? That's exactly what the ExoBrowser wants to enable.
 
-The ExoBrowser aims at exposing the rendering interface in NodeJS, enabling the implementation of most of the browser using Javascript only. It only relies on a minimal amount of C++ and native UI code. Additionally, in the ExoBrowser everything is a WebView, actual pages as well as every UI control. To avoid the Javascript implementation to deal with cross platform UI implementation issues, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's 1st Experiment needs.
+The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additionally, everything is a WebView, actual pages as well as every UI control. To avoid having to deal with cross platform UI implementation issues in Javascript, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's 1st Experiment needs.
+
+```
+
+```
 
 This means that Exo UI controls are actual web pages (we even use AngularJS for most of them) communicating with a local nodeJS server through socket.IO. The NodeJS server has access in Javascript to the low-level ExoBrowser API (see [ExoBrowser JS API Specification](https://github.com/spolu/breach/blob/master/API.md)) to talk to the native platform and rendering engine. This stack is much easier to tinker with and we hope will serve as an invitation to advanced users to customize and enhance the behavior of their browsers. 
 
 In its current version, the ExoBrowser does not directly exposes the rendering engine interfaces to nodeJS but the Chromium Content API (see [Chromium: Content API](http://www.chromium.org/developers/content-module/content-api)) which provides a solid multi-process architecture to build upon.
 
-As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Exo's experiments or Exo itself, being only some possible implementations of it. Our current implementation of Exo's 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
+As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Exo's experiments as well as Exo itself, are only some possible implementations of it that are very easy to hack with. Our current implementation of Exo's 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
+
+The source code of the first version of the ExoBrowser is available and already powers Exo's 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach)) or can be downloaded as part of Experiment 1.
 
 ### Experiments
 
-This is a still incomplete list of experiments for Exo that we'd like to build on top of the ExoBrowser. Please do not hesitate to get in touch if you're particularly interested by one.
+This is a non-exhaustive list of experiments for Exo that we'd like to build on top of the ExoBrowser. Please do not hesitate to get in touch if you're particularly interested by one.
 
 #### Stacked Navigation
 
@@ -48,14 +54,10 @@ See **Sessions**: https://github.com/spolu/breach/wiki/Exp.2:-Sessions
 
 ### Conclusion
 
-#### Alpha Version
-
-The alpha version of Exo will be available here: Mac OS X - [link to come] / Linux - [link to come]
-
 #### Building from the Source Code
 
 You can already build the current development version of Exo. Please refer to [Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
 
 #### Getting Invovled
 
-We're currently actively developing Exo. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [breach-dev](https://groups.google.com/forum/#!forum/breach-dev) or on IRC (Freenode, #exobrowser).
+We're currently actively developing Exo. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [exo-dev](https://groups.google.com/forum/#!forum/exo-dev) or on IRC (Freenode, #exobrowser).
