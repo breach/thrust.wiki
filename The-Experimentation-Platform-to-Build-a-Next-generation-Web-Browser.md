@@ -8,11 +8,17 @@ Exo is a new Browser and more importantly a new Experimentation Platform to buil
 - **Usable** Disruptive but only if it's easy to use and easy to learn
 - **Hackable** Empower users with the ability to easily change or extend the behaviour of their browser
 
-This vision revolves around a set of experiments described below (stacked navigation, sessions, ...). But before building experiments to achieve this visions, we realised early on that we needed a proper testbed to try out concepts, iterate on them and validate them easily. Using platform-specific UI frameworks and C++ code was definitely not going to cut it. So we came up with the **ExoBrowser**. The ExoBrowser is a scriptable platform that lets you easily create a new browser and modify it.
+Before releasing Exo as a full-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
+
+- *Experiment 1*: **Stacked Navigation**
+- *Experiment 2*: **Synchronized Sessions**. 
+
+Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. To make this possible, we realized early on that we needed a proper testbed to try out concepts, iterate and validate them easily. Using platform-specific UI frameworks and C++ code was probably not going to cut it. So we came up with the concept of the  **Scriptable Browser**, we call it the *ExoBrowser*. 
+
 
 ### The Scriptable Browser
 
-The major objective of Exo is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking), instead of relying on a large, monolithic, and very hard to maintain or hack C++ codebase.
+The first major objective of Exo is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking), instead of relying on a large, monolithic, and very hard to maintain or hack C++ codebase.
 
 The basic motivation behind the ExoBrowser is the realization that, building a browser, we have at our disposal a Javascript engine as well as an HTML Rendering engine. So why should we go through the trouble of building the browser using C++? Why not "bootstrap" it and built it out of its own available technnologies? That's exactly what the ExoBrowser wants to enable.
 
