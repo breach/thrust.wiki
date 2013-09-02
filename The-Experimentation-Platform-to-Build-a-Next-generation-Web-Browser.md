@@ -22,9 +22,23 @@ The first major objective of Exo is to implement the ExoBrowser. The ExoBrowser 
 
 The basic motivation behind the ExoBrowser is the realization that, building a browser, we have at our disposal a Javascript Engine as well as an HTML Rendering engine. So why should we go through the trouble of building the browser itself using C++? Why not "bootstrap" it and built it out of its own available technologies? That's exactly what the ExoBrowser wants to enable.
 
-The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additionally, everything is a WebView, actual pages as well as every UI control. To avoid having to deal with cross platform UI implementation issues in Javascript, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's 1st Experiment needs.
+The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additionally, everything is a WebView, actual pages as well as every UI control. To avoid having to deal with cross platform UI  implementation issues in Javascript, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's 1st Experiment needs.
 
 ```
+[Chromium Architecture]
+  
+  (Platform)        #   (Implementation)
++----------------+  #  +-----------------------+
+|  Content API   +-----+     Chrome (C++)      |
++----+-----------+  #  +-----------------------+
+     |              #     |       |        |
++----+---+  +----+  #  +-----+ +-----+ +-------+
+| Webkit +--+ v8 |  #  | GTK | | Win | | Cocoa |
++--------+  +----+  #  +-----+ +-----+ +-------+
+
+`vs.`
+
+[ExoBrowser Architecture]
 
 ```
 
