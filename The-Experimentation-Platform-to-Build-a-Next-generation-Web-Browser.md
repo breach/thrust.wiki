@@ -18,24 +18,21 @@ Each experiments will be released as a specialized browser, whose feature set is
 
 ### The Scriptable Browser
 
-The first major objective of Exo is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking), instead of relying on a large, monolithic, and very hard to maintain or hack C++ codebase.
+The first major objective of Exo is to implement the ExoBrowser. The ExoBrowser (not much to do with, but largely inspired by the [ExoKernel](http://en.wikipedia.org/wiki/Exokernel)) aims at embedding NodeJS on top of a web rendering engine. The main goal pursued is to move the vast majority of the Browser code from C++ to Javascript (leveraging in particular Javascript closures and syntax as well as NodeJS native capabilities such as Networking).
 
-The basic motivation behind the ExoBrowser is the realization that, building a browser, we have at our disposal a Javascript engine as well as an HTML Rendering engine. So why should we go through the trouble of building the browser using C++? Why not "bootstrap" it and built it out of its own available technnologies? That's exactly what the ExoBrowser wants to enable.
+The basic motivation behind the ExoBrowser is the realization that, building a browser, we have at our disposal a Javascript Engine as well as an HTML Rendering engine. So why should we go through the trouble of building the browser using C++? Why not "bootstrap" it and built it out of its own available technologies? That's exactly what the ExoBrowser wants to enable.
 
-The ExoBrowser aims at exposing the rendering interface in NodeJS, enabling the implementation of most of the browser using Javascript only. It only relies on a minimal amount of C++ and native UI code. Additionally, in the ExoBrowser everything is a WebView, actual pages of course as well as every UI control. To avoid the Javascript implementation to deal with cross platform UI implementation issues, the ExoBrowser provides a simplified view hierarchy exposed to the Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's needs.
+The ExoBrowser aims at exposing the rendering interface in NodeJS, enabling the implementation of most of the browser using Javascript only. It only relies on a minimal amount of C++ and native UI code. Additionally, in the ExoBrowser everything is a WebView, actual pages as well as every UI control. To avoid the Javascript implementation to deal with cross platform UI implementation issues, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's 1st Experiment needs.
 
 This means that Exo UI controls are actual web pages (we even use AngularJS for most of them) communicating with a local nodeJS server through socket.IO. The NodeJS server has access in Javascript to the low-level ExoBrowser API (see [ExoBrowser JS API Specification](https://github.com/spolu/breach/blob/master/API.md)) to talk to the native platform and rendering engine. This stack is much easier to tinker with and we hope will serve as an invitation to advanced users to customize and enhance the behavior of their browsers. 
 
 In its current version, the ExoBrowser does not directly exposes the rendering engine interfaces to nodeJS but the Chromium Content API (see [Chromium: Content API](http://www.chromium.org/developers/content-module/content-api)) which provides a solid multi-process architecture to build upon.
 
-As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API, Exo being only one possible implementation of it. Our current implementation of Exo helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interesting in hacking their browser, and foster innovation in the browser space.
-
-*Don't get us wrong, we love C++. But, Javascript, with all its drawbacks and dangers, is just a better fit for rapid prototyping.*
-
+As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Exo's experiments or Exo itself, being only some possible implementations of it. Our current implementation of Exo's 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
 
 ### Experiments
 
-This is a non extensive list of experiments for Exo that we'd like to build on top of the ExoBrowser. Please do not hesitate to get in touch if you're particularly interested by one.
+This is a still incomplete list of experiments for Exo that we'd like to build on top of the ExoBrowser. Please do not hesitate to get in touch if you're particularly interested by one.
 
 #### Stacked Navigation
 
@@ -45,7 +42,7 @@ See **Stacked Navigation**: https://github.com/spolu/breach/wiki/Exp.1:-Stacked-
 
 #### Sessions, Recoverable & Synchronized
 
-A session is the ability to save and restore as well as have multiple independent instances of the entire state of the browser (navigation, history, cookies). 
+A session is the ability to save and restore as well as have multiple independent instances of the entire state of the browser (navigation, history, cookies). Additionally we would like to explore the synchronization of these sessions (cookies included) across devices.
 
 See **Sessions**: https://github.com/spolu/breach/wiki/Exp.2:-Sessions
 
