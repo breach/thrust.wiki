@@ -8,7 +8,7 @@ Exo is a new Browser and more importantly a new Experimentation Platform to buil
 - **Usable** Disruptive but only if it's easy to use and easy to learn
 - **Hackable** Empower users with the ability to easily change or extend the behaviour of their browser
 
-Before releasing Exo as a full-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
+Before releasing Exo as a fully-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
 
 - *Experiment 1*: [Stacked Navigation](https://github.com/spolu/breach/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#stacked-navigation)
 - *Experiment 2*: [Synchronized Sessions](https://github.com/spolu/breach/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#dynchronized-sessions)
