@@ -1,5 +1,5 @@
-**Status**: Under active development
-**Build Availability**: 2013/09/06
+- **Status**: Under active development
+- **Build Availability**: 2013/09/06
 
 Building Breach, we set ourselves out to provide a solution to what we call the "periodic table issue". The periodic table issue arise when you have so many open tabs that you only see the first one or two letter of each tab title (reminiscent of an actual Mendeleev periodic table of elements). In that state, the user has generally lost track of the content of its tabs and at some point, she will in all likelihood, close all her tabs in one batch in order to start a new navigation fresh.
 
