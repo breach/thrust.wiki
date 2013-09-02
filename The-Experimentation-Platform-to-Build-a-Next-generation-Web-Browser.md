@@ -10,8 +10,8 @@ Exo is a new Browser and more importantly a new Experimentation Platform to buil
 
 Before releasing Exo as a full-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
 
-- *Experiment 1*: (**Stacked Navigation**)[#### Stacked Navigation]
-- *Experiment 2*: (**Synchronized Sessions**)[#### Synchronized Sessions]
+- *Experiment 1*: [Stacked Navigation](#### Stacked Navigation)
+- *Experiment 2*: [Synchronized Sessions](#### Synchronized Sessions)
 
 Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. To make this possible, we realized early on that we needed a proper testbed to try out concepts, iterate and validate them easily. Using platform-specific UI frameworks and C++ code was probably not going to cut it. So we came up with the concept of the  **Scriptable Browser**, we call it the *ExoBrowser*. 
 
