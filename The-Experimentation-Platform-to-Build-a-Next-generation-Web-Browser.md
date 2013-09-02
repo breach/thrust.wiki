@@ -24,7 +24,7 @@ The basic motivation behind the ExoBrowser is the realization that, building a b
 
 The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additionally, everything is a WebView, actual pages as well as every UI control. To avoid having to deal with cross platform UI  implementation issues in Javascript, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for Exo's 1st Experiment needs.
 
-```
+```txt
 [Chromium Architecture]
   
   (Platform)        #   (Browser Implementation)
