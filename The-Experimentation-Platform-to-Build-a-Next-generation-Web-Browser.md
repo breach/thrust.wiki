@@ -58,8 +58,6 @@ As we mentioned, the major benefit from this approach is that the resulting Brow
 
 The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/breach/wiki/Exp.1:-Stacked-Navigation))
 
-Launching an ExoBrowser app 
-
 ### Experiments
 
 This is a non-exhaustive list of experiments that we'd like to build on top of the ExoBrowser. Please do not hesitate to get in touch if you're particularly interested by one.
