@@ -84,6 +84,6 @@ We want to hear from you, do not hesitate to get in touch!
 
 You can already build the current development version of the ExoBrowser. Please refer to [Building Exo](https://github.com/spolu/exo/wiki/Building-Exo).
 
-#### Getting Invovled
+#### Getting Involved
 
 We're currently actively developing the ExoBrowser. We're looking for as much feedback as we can as well as developers interested in tinkering with the ExoBrowser concept. Please get in touch on our mailing list: [exobrowser-dev](https://groups.google.com/forum/#!forum/exobrowser-dev) or on IRC (Freenode, #exobrowser).
