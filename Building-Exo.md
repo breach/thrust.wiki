@@ -1,16 +1,16 @@
-1. Breach is based on both Chromium (Content API) and Node.JS, two very active opensource projects. To be able to properly integrate these two projects, we have to apply a few modifications to each. To keep track of these modifications, we use a patch for the `chromium` repository (as we only alter a few files) and a specific forked branch for `node`.
+1. Exo is based on both Chromium (Content API) and Node.JS, two very active opensource projects. To be able to properly integrate these two projects, we have to apply a few modifications to each. To keep track of these modifications, we use a patch for the `chromium` repository (as we only alter a few files) and a specific forked branch for `node`.
 
 ## The DEPS Directory
 
-The source code of Breach being valid only in the context of `chromium` and `node`, for any given version of Breach we need to be able to know which commit to checkout in both repositories. The DEPS Directory exists for this reason. It maintains a set of revision and patches needed to build the current state of the source code:
+The source code of Exo being valid only in the context of `chromium` and `node`, for any given version of Exo we need to be able to know which commit to checkout in both repositories. The DEPS Directory exists for this reason. It maintains a set of revision and patches needed to build the current state of the source code:
 ```
 chromium.HEAD    # the commit to use for `chromium`
 chromium.patch   # the patch to apply there
-node_breach.HEAD # the commit to use for breach branch of `node`
-node.HEAD        # used internally to know on which commit of `node` the `breach` branch is based
+node_exo.HEAD   # the commit to use for exo branch of `node`
+node.HEAD        # used internally to know on which commit of `node` the `exo` branch is based
 ```
 
-Whenever working with Breach, you must have Chromium and NodeJS checked out at the revisions specified in the DEPS directory of the Breach revision you're working on.
+Whenever working with Exo, you must have Chromium and NodeJS checked out at the revisions specified in the DEPS directory of the Exo revision you're working on.
 
 ## Getting the Code
 
@@ -34,26 +34,26 @@ A new `src/` directory should have been checked out in your `chromium` directory
 
 #### Get NodeJS Source Code
 
-1. in `src/third_party/` run `git clone -b breach https://github.com/spolu/node.git`
+1. in `src/third_party/` run `git clone -b exo https://github.com/spolu/node.git`
 
-#### Get Breach Source Code
+#### Get Exo Source Code
 
-1. clone `git@github.com:spolu/breach.git` in `src/`
+1. clone `git@github.com:spolu/exo.git` in `src/`
 
 #### Check out the correct Revisions
 
-1. in `src/`, ``gclient sync -r `cat breach/DEPS/chromium.HEAD`
-2. in `src/third_party/node/`, ``git reset --hard `cat ../../breach/DEPS/node.HEAD` ``
+1. in `src/`, ``gclient sync -r `cat exo/DEPS/chromium.HEAD`
+2. in `src/third_party/node/`, ``git reset --hard `cat ../../exo/DEPS/node.HEAD` ``
 
 #### Apply the Patches on Chromium
 
-You must be at the correct revision indicated in `breach/DEPS/chromium.HEAD` for this to work.
+You must be at the correct revision indicated in `exo/DEPS/chromium.HEAD` for this to work.
 
-1. in `src/`, `git apply breach/DEPS/chromium.patch`
+1. in `src/`, `git apply exo/DEPS/chromium.patch`
 
 *Your tree is now ready for work!*
 
-## Building Breach
+## Building Exo
 
 We rely on Chromium cross-platform build tools (more specifically, `gyp`). Please refer to [Chromium: Linux Build Instructions](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions) or [Chromium: Mac Build Instructions](https://code.google.com/p/chromium/wiki/MacBuildInstructions) for more informations.
 
@@ -67,24 +67,24 @@ Additionally we use `ninja` as our build system. See [Chromium: Ninja Build](htt
 
 #### Generate Build files
 
-1. in `src/`, run `build/gyp_chromium breach/breach.gyp`
+1. in `src/`, run `build/gyp_chromium exo/exo.gyp`
 2. in `src/third_party/node`, run `./configure --ninja` or `./configure --ninja --dest-cpu ia32` on OSX
 
-This generates all the files needed to build Breach (ninja, Makefile, XCode, ...) depending on your platform and configuration.
+This generates all the files needed to build Exo (ninja, Makefile, XCode, ...) depending on your platform and configuration.
 
 #### Build
 
-1. in `src/`, run `ninja -C out/Debug breach -j1` (this may take some time)
+1. in `src/`, run `ninja -C out/Debug exo -j1` (this may take some time)
 
-## Updating Breach
+## Updating Exo
 
-As described above, to update Breach, you first need to update the breach tree and then update `node` and `chromium` to the HEADs and patches specified in the `DEPS` directory.
+As described above, to update Exo, you first need to update the Exo tree and then update `node` and `chromium` to the HEADs and patches specified in the `DEPS` directory.
 
 First, make sure that you haven't altered any file in the `src/third_party/node/` or `src/` subdirectories as the following process will erase them.
 
-#### Update `src/breach/`
+#### Update `src/exo/`
 
-In `src/breach/`:
+In `src/exo/`:
 
 1.  pull master (or another branch) `git pull origin master`
 
@@ -92,17 +92,17 @@ In `src/breach/`:
 
 In `src/third_party/node/`:
 
-1. fetch the `breach` branch objects: `git fetch origin breach`
-3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../breach/DEPS/node_breach.HEAD` ``
+1. fetch the `exo` branch objects: `git fetch origin exo`
+3. checkout the `DEPS` HEAD: ``git reset --hard `cat ../../exo/DEPS/node_exo.HEAD` ``
 
 #### Update `src/`
 
 1. revert all files with: `git reset --hard HEAD`
-2. in `src/`, ``gclient sync -r `cat breach/DEPS/chromium.HEAD` ``
-3. in `src/`, `git apply breach/DEPS/chromium.patch`
+2. in `src/`, ``gclient sync -r `cat exo/DEPS/chromium.HEAD` ``
+3. in `src/`, `git apply exo/DEPS/chromium.patch`
 
 #### Regenerate your build files
 
 In `src/`
 
-1. run `build/gyp_chromium breach/breach.gyp`
+1. run `build/gyp_chromium exo/exo.gyp`
