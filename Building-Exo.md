@@ -3,10 +3,10 @@
 ## The DEPS Directory
 
 The source code of Exo being valid only in the context of `chromium` and `node`, for any given version of Exo we need to be able to know which commit to checkout in both repositories. The DEPS Directory exists for this reason. It maintains a set of revision and patches needed to build the current state of the source code:
-```
+```txt
 chromium.HEAD    # the commit to use for `chromium`
 chromium.patch   # the patch to apply there
-node_exo.HEAD   # the commit to use for exo branch of `node`
+node_exo.HEAD    # the commit to use for exo branch of `node`
 node.HEAD        # used internally to know on which commit of `node` the `exo` branch is based
 ```
 
