@@ -11,7 +11,7 @@ We set out to build a new Browser and more importantly a new Experimentation Pla
 Before releasing a fully-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
 
 - *Experiment 1*: [Stacked Navigation](https://github.com/spolu/exo/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#stacked-navigation)
-- *Experiment 2*: [Synchronized Sessions](https://github.com/exo/exo/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#dynchronized-sessions)
+- *Experiment 2*: [Synchronized Sessions](https://github.com/spolu/exo/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#synchronized-sessions)
 
 Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. To make this possible, we realized early on that we needed a proper testbed to try out concepts, iterate and validate them easily. Using platform-specific UI frameworks and C++ code was probably not going to cut it. So we came up with the concept of the **Scriptable Browser**. We call it the *ExoBrowser*. 
 
