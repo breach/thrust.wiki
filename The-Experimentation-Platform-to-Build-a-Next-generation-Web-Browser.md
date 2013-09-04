@@ -10,8 +10,8 @@ We set out to build a new Browser and more importantly a new Experimentation Pla
 
 Before releasing a fully-fledged browser, our goal is to run a set of experiments to explore specific concepts we find particularly interesting: 
 
-- *Experiment 1*: [Stacked Navigation](https://github.com/spolu/breach/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#stacked-navigation)
-- *Experiment 2*: [Synchronized Sessions](https://github.com/spolu/breach/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#dynchronized-sessions)
+- *Experiment 1*: [Stacked Navigation](https://github.com/spolu/exo/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#stacked-navigation)
+- *Experiment 2*: [Synchronized Sessions](https://github.com/exo/exo/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser/#dynchronized-sessions)
 
 Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. To make this possible, we realized early on that we needed a proper testbed to try out concepts, iterate and validate them easily. Using platform-specific UI frameworks and C++ code was probably not going to cut it. So we came up with the concept of the **Scriptable Browser**. We call it the *ExoBrowser*. 
 
@@ -48,15 +48,15 @@ The basic motivation behind the ExoBrowser is the realization that, building a b
 +--------+  +----+ +------------------+  #  +-----------------------+
 ```
 
-The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additionally, everything is a WebView, actual pages as well as every UI control. To avoid having to deal with cross platform UI  implementation issues in Javascript, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/breach/blob/master/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for the 1st Experiment needs.
+The ExoBrowser only relies on a minimal amount of C++ and native UI code. Additionally, everything is a WebView, actual pages as well as every UI control. To avoid having to deal with cross platform UI  implementation issues in Javascript, the ExoBrowser provides a simplified view hierarchy exposed through its Javascript API (see [exo_browser.h](https://github.com/spolu/exo/blob/master/exo_browser/browser/ui/exo_browser.h)). This model is meant to be improved but has already proven itself powerful enough for the 1st Experiment needs.
 
-This means that UI controls are actual web pages (we even use AngularJS for most of them) communicating with a local nodeJS server through socket.IO. The NodeJS server has access in Javascript to the low-level ExoBrowser API (see [ExoBrowser JS API Specification](https://github.com/spolu/breach/blob/master/API.md)) to talk to the native platform and rendering engine. This stack is much easier to tinker with and we hope will serve as an invitation to advanced users to customize and enhance the behavior of their browsers. 
+This means that UI controls are actual web pages (we even use AngularJS for most of them) communicating with a local nodeJS server through socket.IO. The NodeJS server has access in Javascript to the low-level ExoBrowser API (see [ExoBrowser JS API Specification](https://github.com/spolu/exo/blob/master/API.md)) to talk to the native platform and rendering engine. This stack is much easier to tinker with and we hope will serve as an invitation to advanced users to customize and enhance the behavior of their browsers. 
 
 In its current version, the ExoBrowser does not directly exposes the rendering engine interfaces to nodeJS but the Chromium Content API (see [Chromium: Content API](http://www.chromium.org/developers/content-module/content-api)) which provides a solid multi-process architecture to build upon.
 
 As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Our Experiments being only some possible implementations. Our current implementation of the 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
 
-The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/breach/wiki/Exp.1:-Stacked-Navigation))
+The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/exo/wiki/Building-Exo)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation))
 
 ### Experiments
 
@@ -66,13 +66,13 @@ This is a non-exhaustive list of experiments that we'd like to build on top of t
 
 The Stacked Navigation is an attempt to solve the issues that arise when you open too many tables. The Stacked Navigation is somewhere between today's tabs and browsing history. It is a vertical list of pages you interacted with, the most recent ones being at the top. 
 
-See [Exp.1: Stacked Navigation](https://github.com/spolu/breach/wiki/Exp.1:-Stacked-Navigation)
+See [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation)
 
 #### Synchronized Sessions
 
 A session is the ability to save and restore as well as have multiple independent instances of the entire state of the browser (navigation, history, cookies). Additionally we would like to explore the synchronization of these sessions (cookies included) across devices.
 
-See [Exp.2: Synchronized Sessions](https://github.com/spolu/breach/wiki/Exp.2:-Synchonized-Sessions)
+See [Exp.2: Synchronized Sessions](https://github.com/spolu/exo/wiki/Exp.2:-Synchonized-Sessions)
 
 ### Conclusion
 
@@ -80,7 +80,7 @@ We're very excited by the possibilities opened by the ExoBrowser. We've already 
 
 #### Building from the Source Code
 
-You can already build the current development version of the ExoBrowser. Please refer to [Building & Updating Exo](https://github.com/spolu/breach/wiki/Building-&-Updating-Breach).
+You can already build the current development version of the ExoBrowser. Please refer to [Building Exo](https://github.com/spolu/exo/wiki/Building-Exo).
 
 #### Getting Invovled
 
