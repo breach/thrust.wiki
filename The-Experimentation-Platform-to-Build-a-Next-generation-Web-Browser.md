@@ -78,6 +78,8 @@ See [Exp.2: Synchronized Sessions](https://github.com/spolu/exo/wiki/Exp.2:-Sync
 
 We're very excited by the possibilities opened by the ExoBrowser. We've already used it quite extensively working on our first experiment and we are very pleased with how it helped us create a fully custom Browser from scratch and how easy it is to modify the behaviour of the resulting browser. We hope it will get some people excited as well, and play a role as enabler for them to customize or build entire new browsing experiences.
 
+We want to hear from you, do not hesitate to get in touch!
+
 #### Building from the Source Code
 
 You can already build the current development version of the ExoBrowser. Please refer to [Building Exo](https://github.com/spolu/exo/wiki/Building-Exo).
