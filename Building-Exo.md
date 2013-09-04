@@ -42,7 +42,7 @@ A new `src/` directory should have been checked out in your `chromium` directory
 
 #### Check out the correct Revisions
 
-1. in `src/`, ``gclient sync -r `cat exo/DEPS/chromium.HEAD`
+1. in `src/`, ``gclient sync -r `cat exo/DEPS/chromium.HEAD` ``
 2. in `src/third_party/node/`, ``git reset --hard `cat ../../exo/DEPS/node.HEAD` ``
 
 #### Apply the Patches on Chromium
