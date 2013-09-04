@@ -9,4 +9,7 @@ The solution we would like to experiment is called  **Stacked Navigation**. The 
 
 It provides two main enhancement. First, the set of open tabs requires less maintenance by the user. It does not need to be "curated" anymore, the most useful tabs (the least recently used) are always close. Then, it exposes more directly to the user the power of the search in its current session history.
 
-We believe it's only by building it that we will be able to assess its usefulness. The Stacked Navigation is currently under development as Exo's 1st Experiment. We'll post screenshots as soon as we'll have them ready.
+We believe it's only by building it that we will be able to assess its usefulness. The Stacked Navigation is currently under development as Exo's 1st Experiment. You can find below an initial screenshot (no UI design work yet).
+
+![Stacked Navigation Screenshot](https://f.cloud.github.com/assets/15067/1078722/b7909be6-1531-11e3-837b-1764eab48739.png)
+
