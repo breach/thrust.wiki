@@ -56,7 +56,7 @@ In its current version, the ExoBrowser does not directly exposes the rendering e
 
 As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Our Experiments being only some possible implementations. Our current implementation of the 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
 
-The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building & Updating Exo](https://github.com/spolu/exo/wiki/Building-Exo)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation))
+The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building Exo](https://github.com/spolu/exo/wiki/Building-Exo)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation))
 
 ### Experiments
 
