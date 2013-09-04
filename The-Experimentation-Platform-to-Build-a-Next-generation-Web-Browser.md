@@ -64,7 +64,7 @@ This is a non-exhaustive list of experiments that we'd like to build on top of t
 
 #### Stacked Navigation
 
-The Stacked Navigation is an attempt to solve the issues that arise when you open too many tables. The Stacked Navigation is somewhere between today's tabs and browsing history. It is a vertical list of pages you interacted with, the most recent ones being at the top. 
+The Stacked Navigation is an attempt to solve the issues that arise when you open too many tabs. The Stacked Navigation is somewhere between today's tabs and browsing history. It is a vertical list of pages you interacted with, the most recent ones being at the top. 
 
 See [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation)
 
