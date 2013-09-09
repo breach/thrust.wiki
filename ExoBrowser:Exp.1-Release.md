@@ -14,6 +14,14 @@ See [The Experimentation Platform to Build a Next Generation Browser](https://gi
 
 #### Exp.1: Stacked Navigation
 
+The 1st Experiment explores the concept of Stacked Navigation:
+
+```
+Vertical list of tabs / LRU Ordered
+Pin/Unpin Tabs at the top of the Stack
+Search in opened tabs
+```
+
 See [Exp.1: Stacked Navigation](https://github.com/spolu/exo_browser/wiki/Exp.1:-Stacked-Navigation)
 
 ![Stacked Navigation Screenshot](https://f.cloud.github.com/assets/15067/1078722/b7909be6-1531-11e3-837b-1764eab48739.png)
@@ -21,4 +29,3 @@ See [Exp.1: Stacked Navigation](https://github.com/spolu/exo_browser/wiki/Exp.1:
 Quick Intro to the Experiment: [slides](http://slid.es/stanislaspolu/exo_browser-exp1)
 
 #### Hacking with the ExoBrowser
-
