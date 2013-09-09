@@ -1,7 +1,7 @@
 From a user perspective, most of what today's web-browsers are dates back to the introduction of the tabbed browsing in 1997 ([Wikipedia: Tab (GUI)](http://en.wikipedia.org/wiki/Tab_%28GUI%29)). At this time, we restarted our computers, the closest thing to a smartphone we had was the Apple Newton, and we were "online" only for a couple of minutes through dial-up connections. 
 
 Despite these major contextual shifts, this legacy approach to web-browsing was never challenged. We believe it simply does not cut it anymore for today's Web where the browser is always on, always connected.
-
+ E
 We set out to build a new Browser and more importantly a new Experimentation Platform to build a better Browser for today's Web.
 
 - **Free** Open-source, and most importantly freed from any assumptions we have about web browsing
@@ -56,7 +56,7 @@ In its current version, the ExoBrowser does not directly exposes the rendering e
 
 As we mentioned, the major benefit from this approach is that the resulting Browser is fully scriptable on top of the ExoBrowser API. Our Experiments being only some possible implementations. Our current implementation of the 1st Experiment helped us confirm that this approach tremendously reduced our development time. We do hope this will also empower developers interested in hacking their browser, and foster innovation in the browser space.
 
-The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building Exo](https://github.com/spolu/exo/wiki/Building-Exo)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation))
+The source code of the first version of the ExoBrowser is available and already powers our 1st Experiment. It can be built from the sources ([Building the ExoBrowser](https://github.com/spolu/exo_browser/wiki/Building-the-ExoBrowser)). It will also be available as a binary as part of the first Experiment release (see [Exp.1: Stacked Navigation](https://github.com/spolu/exo/wiki/Exp.1:-Stacked-Navigation))
 
 ### Experiments
 
@@ -82,7 +82,7 @@ We want to hear from you, do not hesitate to get in touch!
 
 #### Building from the Source Code
 
-You can already build the current development version of the ExoBrowser. Please refer to [Building Exo](https://github.com/spolu/exo/wiki/Building-Exo).
+You can already build the current development version of the ExoBrowser. Please refer to [Building the ExoBrowser](https://github.com/spolu/exo_browser/wiki/Building-the-ExoBrowser).
 
 #### Getting Involved
 
