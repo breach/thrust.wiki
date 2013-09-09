@@ -1,6 +1,6 @@
 - Download files
 
-###  The ExoBrowser 
+#### The ExoBrowser Platform
 
 The ExoBrowser is a scriptable platform designed to ease the experimentation with new concepts for the Web Browser.
 
@@ -12,11 +12,13 @@ The ExoBrowser exposes its API (parts of the Chromium Content API + a Simple Vie
 
 See [The Experimentation Platform to Build a Next Generation Browser](https://github.com/spolu/exo_browser/wiki/The-Experimentation-Platform-to-Build-a-Next-generation-Web-Browser)
 
-### Exp.1: Stacked Navigation
+#### Exp.1: Stacked Navigation
 
-We're currently focused on running a set of experiments on top of the ExoBrowser to explore new concepts:
+See [Exp.1: Stacked Navigation](https://github.com/spolu/exo_browser/wiki/Exp.1:-Stacked-Navigation)
 
-- *Experiment 1*: Stacked Navigation
-- *Experiment 2*: Synchronized Sessions
+![Stacked Navigation Screenshot](https://f.cloud.github.com/assets/15067/1078722/b7909be6-1531-11e3-837b-1764eab48739.png)
 
-Each experiments will be released as a specialized browser, whose feature set is focused on the related experiment. 
+Quick Intro to the Experiment: [[slides]](http://slid.es/stanislaspolu/exo_browser-exp1)
+
+#### Hacking with the ExoBrowser
+
