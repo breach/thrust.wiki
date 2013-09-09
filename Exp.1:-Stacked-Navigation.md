@@ -13,8 +13,6 @@ Pin/Unpin Tabs at the top of the Stack
 Search in opened tabs
 ```
 
-It provides two main enhancement. First, the set of open tabs requires less maintenance by the user. It does not need to be "curated" anymore, the most useful tabs (the least recently used) are always close. Then, it exposes more directly to the user the power of the search in its current session history.
-
-We believe it's only by building it that we will be able to assess its usefulness. The Stacked Navigation is currently under development as the ExoBrowser's 1st Experiment. You can find below an initial screenshot (no UI design work yet).
+It provides two main enhancements. First, the set of open tabs requires less maintenance by the user. It does not need to be "curated" anymore, the most useful tabs (the least recently used) are always close. Then, it exposes more directly to the user the power of the search in its current session history.
 
 ![Stacked Navigation Screenshot](https://f.cloud.github.com/assets/15067/1078722/b7909be6-1531-11e3-837b-1764eab48739.png)
