@@ -7,9 +7,14 @@ We believe that the periodic table issue is due to an overuse of the tabs for mo
 
 The solution we would like to experiment is called  **Stacked Navigation**. The Stacked Navigation is a cross product between today's tabs and browsing history. It is a vertical list of pages you interacted with, the most recent ones being at the top. You generally don't access old pages manually but more likely through a search interface. In other words, its a vertical, searchable list of tabs. Whenever you interact with one, it gets moved to the top of the stack.
 
+```
+Vertical list of tabs / LRU Ordered
+Pin/Unpin Tabs at the top of the Stack
+Search in opened tabs
+```
+
 It provides two main enhancement. First, the set of open tabs requires less maintenance by the user. It does not need to be "curated" anymore, the most useful tabs (the least recently used) are always close. Then, it exposes more directly to the user the power of the search in its current session history.
 
 We believe it's only by building it that we will be able to assess its usefulness. The Stacked Navigation is currently under development as the ExoBrowser's 1st Experiment. You can find below an initial screenshot (no UI design work yet).
 
 ![Stacked Navigation Screenshot](https://f.cloud.github.com/assets/15067/1078722/b7909be6-1531-11e3-837b-1764eab48739.png)
-
