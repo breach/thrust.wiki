@@ -34,19 +34,19 @@ Quick Intro to the Experiment: [slides](http://slid.es/stanislaspolu/exo_browser
 You can **dump** the Javascript code of the experiment locally, **modify** it, and **interpret** it directly with the ExoBrowser executable.
 
 *On Mac OS X*:
-{% highlight bash %}
+```bash
 $ ./ExoBrowser.app/Contents/MacOS/ExoBrowser --dump-app
 $ cd app/
 ...
 $ open ExoBrowser.app --args --raw app/index.js
-{% endhighlight %}
+```
 
 *On Linux*:
-{% highlight bash %}
+```bash
 $ ./exo_browser --dump-app
 $ cd app/
 ...
 $ ./exo_browser --raw app/index.js
-{% endhighlight %}
+```
 
 See the [ExoBrowser JS API Specification](https://github.com/spolu/exo_browser/blob/master/API.md)
