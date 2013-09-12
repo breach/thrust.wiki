@@ -29,6 +29,7 @@ node.patch
 
 1. `mkdir chromium && cd chromium`
 2. `gclient config http://git.chromium.org/chromium/src.git --git-deps` (this may take some time)
+3. `gclient sync`
 
 A new `src/` directory should have been checked out in your `chromium` directory.
 
