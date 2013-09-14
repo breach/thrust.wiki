@@ -24,7 +24,7 @@ We need the Chromium `depot_tools` to work with Chromium source code. Please ref
 
 #### Get Chrome Source Code
 
-Please refer to [Chromium: Get The Code](http://dev.chromium.org/developers/how-tos/get-the-code) for more informations about checking out Chromium. We're using the git workflow.
+Please refer to [Chromium: Get The Code](http://dev.chromium.org/developers/how-tos/get-the-code) for more information about checking out Chromium. We're using the git workflow.
 node.patch
 
 1. `mkdir chromium && cd chromium`
@@ -58,7 +58,7 @@ You must be at the correct revision indicated in `exo_browser/DEPS/chromium.HEAD
 
 We rely on Chromium cross-platform build tools (more specifically, `gyp`). Please refer to [Chromium: Linux Build Instructions](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions) or [Chromium: Mac Build Instructions](https://code.google.com/p/chromium/wiki/MacBuildInstructions) for more informations.
 
-Additionally we use `ninja` as our build system. See [Chromium: Ninja Build](https://code.google.com/p/chromium/wiki/NinjaBuild) for more informations.
+Additionally we use `ninja` as our build system. See [Chromium: Ninja Build](https://code.google.com/p/chromium/wiki/NinjaBuild) for more information.
 
 #### Prerequesites
 
