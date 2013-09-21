@@ -40,7 +40,7 @@ A new `src/` directory should have been checked out in your `chromium` directory
 #### Get NodeJS Source Code
 
 1. in `src/third_party/` run `git clone -b exo_browser https://github.com/spolu/node.git`
-2. in `src/third_party/node/`, ``git reset --hard `cat ../../exo_browser/DEPS/node.HEAD` ``
+2. in `src/third_party/node/`, ``git reset --hard `cat ../../exo_browser/DEPS/node_exo_browser.HEAD` ``
 
 #### Apply the Patches on Chromium
 
