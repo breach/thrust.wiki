@@ -21,7 +21,7 @@ We need the Chromium `depot_tools` to work with Chromium source code. Please ref
 1. clone `https://chromium.googlesource.com/chromium/tools/depot_tools.git` in a directory of your choice.
 2. add `depot_tools` to your `PATH`: ``export PATH="$PATH":`pwd`/depot_tools``
 3. you can update your `.bashrc` file to avoid adding it to the `PATH` each time you need it
-4. If you haven't already, install git, subversion and git-svn, which are needed by the gclient.
+4. If you haven't already: install git, subversion and git-svn, which are needed by the gclient.
 
 #### Get Chrome Source Code
 
