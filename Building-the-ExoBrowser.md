@@ -53,7 +53,7 @@ You must be at the correct revision indicated in `exo_browser/DEPS/chromium.HEAD
 
 ## Building the ExoBrowser
 
-We rely on Chromium cross-platform build tools (more specifically, `gyp`). Please refer to [Chromium: Linux Build Instructions](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions) or [Chromium: Mac Build Instructions](https://code.google.com/p/chromium/wiki/MacBuildInstructions) for more informations.
+We rely on Chromium cross-platform build tools (more specifically, `gyp`). Please refer to [**Chromium: Linux Build Instructions**](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions) or [**Chromium: Mac Build Instructions**](https://code.google.com/p/chromium/wiki/MacBuildInstructions) for more information.
 
 Additionally we use `ninja` as our build system. See [Chromium: Ninja Build](https://code.google.com/p/chromium/wiki/NinjaBuild) for more information.
 
