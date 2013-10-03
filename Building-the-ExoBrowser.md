@@ -33,7 +33,7 @@ node.patch
 2. `gclient config http://src.chromium.org/chrome/releases/30.0.1599.50/` (replace with value of `DEPS`) 
 3. `gclient sync` (this may take some time. SVN read-access not needed)
 
-A new `src/` directory should have been checked out in your `chromium` directory. In the following src refers to chromium/src directory.
+A new `src/` directory should have been checked out in your `chromium` directory. In the following src refers to the chromium/src directory.
 
 #### Get the ExoBrowser Source Code
 
