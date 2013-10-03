@@ -1,4 +1,4 @@
-1. The ExoBrowser is based on both Chromium (Content API) and Node.JS, two very active opensource projects. To be able to properly integrate these two projects, we have to apply a few modifications to each. To keep track of these modifications, we use a patch for the `chromium` repository (as we only alter a few files) and a specific forked branch for `node`.
+The ExoBrowser is based on both Chromium (Content API) and Node.JS, two very active opensource projects. To be able to properly integrate these two projects, we have to apply a few modifications to each. To keep track of these modifications, we use a patch for the `chromium` repository (as we only alter a few files) and a specific forked branch for `node`.
 
 ## The DEPS Directory
 
