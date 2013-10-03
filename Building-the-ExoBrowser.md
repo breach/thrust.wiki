@@ -18,10 +18,11 @@ Whenever working with the ExoBrowser, you must have Chromium and NodeJS checked 
 
 We need the Chromium `depot_tools` to work with Chromium source code. Please refer to [Chromium: Install depot_tools](http://dev.chromium.org/developers/how-tos/install-depot-tools) for more information.
 
-1. clone `https://chromium.googlesource.com/chromium/tools/depot_tools.git` in a directory of your choice.
-2. add `depot_tools` to your `PATH`: ``export PATH="$PATH":`pwd`/depot_tools``
-3. you can update your `.bashrc` file to avoid adding it to the `PATH` each time you need it
-4. If you haven't already: install git, subversion and git-svn (``apt-get install git subversion git-svn``).
+1. create a project directory, say `mkdir exo && cd exo`
+2. clone `https://chromium.googlesource.com/chromium/tools/depot_tools.git` in a directory of your choice.
+3. add `depot_tools` to your `PATH`: ``export PATH="$PATH":`pwd`/depot_tools``
+4. you can update your `.bashrc` file to avoid adding it to the `PATH` each time you need it
+5. If you haven't already: install git, subversion and git-svn (``apt-get install git subversion git-svn``).
 
 #### Get Chrome Source Code
 
@@ -32,7 +33,7 @@ node.patch
 2. `gclient config http://src.chromium.org/chrome/releases/30.0.1599.50/` (replace with value of `DEPS`) 
 3. `gclient sync` (this may take some time. SVN read-access not needed)
 
-A new `src/` directory should have been checked out in your `chromium` directory.
+A new `src/` directory should have been checked out in your `chromium` directory. In the following src refers to chromium/src directory.
 
 #### Get the ExoBrowser Source Code
 
