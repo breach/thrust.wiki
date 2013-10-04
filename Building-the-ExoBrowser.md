@@ -80,3 +80,5 @@ This generates all the files needed to build the ExoBrowser (ninja, Makefile, XC
 ## Troubleshooting
 
 Much more information can be found within the project Chromium itself. The goal with the exo_browser is to make this very simple, so please open up an issue if you run into problems.
+
+If you get the message `Running without the SUID sandbox!` try exo_browser --no-sandbox.
