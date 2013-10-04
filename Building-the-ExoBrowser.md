@@ -74,8 +74,8 @@ This generates all the files needed to build the ExoBrowser (ninja, Makefile, XC
 #### Build
 
 1. in `src/`, run `ninja -C out/Debug exo_browser -j8` (this may take some time)
-
-You should now be able to run the exo_browser binary in `src/out/Debug`
+2. cd into `src/out/Debug/shell` and `npm install`
+3. You should now be able to run the exo_browser binary in `src/out/Debug`
 
 ## Troubleshooting
 
