@@ -1,6 +1,8 @@
 The ExoBrowser is based on both Chromium (Content API) and Node.JS, two very active opensource projects. To be able to properly integrate these two projects, we have to apply a few modifications to each. To keep track of these modifications, we use a patch for the `chromium` repository (as we only alter a few files) and a specific forked branch for `node`.
 
-## The DEPS Directory
+Steps 1 and 2 are identical for all systems (Linux, Mac and Windows).
+
+## 1. The DEPS Directory
 
 The source code of the ExoBrowser being valid only in the context of `chromium` and `node`, for any given version of the ExoBrowser we need to be able to know which commit to checkout in both repositories. The DEPS Directory exists for this reason. It maintains a set of revision and patches needed to build the current state of the source code:
 ```txt
@@ -12,7 +14,7 @@ node.HEAD             # used internally to know on which commit of `node` the `e
 
 Whenever working with the ExoBrowser, you must have Chromium and NodeJS checked out at the revisions specified in the DEPS directory of the ExoBrowser revision you're working on.
 
-## Getting the Code
+## 2. Getting the Code
 
 #### Prerequesites
 
@@ -52,7 +54,7 @@ You must be at the correct revision indicated in `exo_browser/DEPS/chromium.HEAD
 
 *Your tree is now ready for work!*
 
-## Building the ExoBrowser
+## 3. Building the ExoBrowser
 
 We rely on Chromium cross-platform build tools (more specifically, `gyp`). Please refer to 
 * [Chromium: Linux Build Instructions](https://code.google.com/p/chromium/wiki/LinuxBuildInstructions)
