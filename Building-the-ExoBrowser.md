@@ -33,6 +33,7 @@ node.patch
 
 1. `mkdir chromium && cd chromium`
 2. `gclient config http://src.chromium.org/chrome/releases/30.0.1599.50/` (replace with value of `DEPS`) 
+3. `svn ls https://src.chromium.org/chrome` to accept permanently the certificate from googlecode
 3. `gclient sync` (this may take some time. SVN read-access not needed)
 
 A new `src/` directory should have been checked out in your `chromium` directory. In the following `src/` refers to the `chromium/src` directory.
