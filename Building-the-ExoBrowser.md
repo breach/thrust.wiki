@@ -21,7 +21,7 @@ Whenever working with the ExoBrowser, you must have Chromium and NodeJS checked 
 We need the Chromium `depot_tools` to work with Chromium source code. Please refer to [Chromium: Install depot_tools](http://dev.chromium.org/developers/how-tos/install-depot-tools) for more information.
 
 1. create a project directory, say `mkdir exo_browser && cd exo_browser`
-2. clone `https://chromium.googlesource.com/chromium/tools/depot_tools.git`
+2. git clone `https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 3. add `depot_tools` to your `PATH`: ``export PATH="$PATH":`pwd`/depot_tools``
 4. you can update your `.bashrc` file to avoid adding it to the `PATH` each time you need it
 5. If you haven't already: install git, subversion and git-svn (``apt-get install git subversion git-svn``).
