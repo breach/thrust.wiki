@@ -88,4 +88,18 @@ This generates all the files needed to build the ExoBrowser (ninja, Makefile, XC
 
 Much more information can be found within the project Chromium itself. One goal is to make this very simple, so please open up an issue if you run into problems.
 
-If you get the message `Running without the SUID sandbox!` try exo_browser --no-sandbox or install the sandbox.
+If you get the message `Running without the SUID sandbox!` try exo_browser --no-sandbox or install the sandbox. In the latter case you may need to set the CHROME_DEVEL_SANDBOX environment variable (e.g., export CHROME_DEVEL_SANDBOX=/usr/lib/chromium/chrome-sandbox).
+
+#### Installing Chromium on Arch
+
+On Arch Linux you may run into several issues when installing Chromium.  Three common issues are python version mismatch, linking with the gold linker, and using tcmalloc.
+
+Arch ships with python3 and python2.7. First, you want to make sure that python links to python2.7 (e.g., create a symlink in your home directory and add that that to your PATH: `ln -s /usr/bin/python2.7 $HOME/bin/python ; export PATH=$HOME/bin:$PATH`). Second, when you run the gclient hooks you want to tell the build system that you're using 2.7 and not 2.6. So, in step 5 of the Chromium install run `GYP_DEFINES=python_ver=2.7 gclient runhooks` instead.
+
+To address the other issues, you'll want to modify your gypi file to not use the gold linker or tcmalloc:
+
+* `'linux_use_gold_flags%': 0`,
+* `'linux_use_gold_binary%': 0`,
+* `'linux_use_tcmalloc': 0`
+
+If you're still running into issues, you may want to take a look at the patches that come with the PKGBUILD. You can get the latest with: `yaourt -G chromium-dev`.
