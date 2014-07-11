@@ -32,7 +32,7 @@ Please refer to [Chromium: Get The Code](http://dev.chromium.org/developers/how-
 node.patch
 
 1. `mkdir chromium && cd chromium`
-2. `gclient config http://src.chromium.org/chrome/releases/XX.X.XXXX.XX/` (replace with value of `DEPS`, currently 32.0.1700.68) 
+2. `gclient config http://src.chromium.org/chrome/releases/XX.X.XXXX.XX/` (replace with value of `DEPS`, currently 35.0.1916.114) 
 3. `svn ls https://src.chromium.org/chrome` to accept permanently the certificate from googlecode
 4. `gclient sync` (this may take some time. SVN read-access not needed)
 5. `gclient runhooks`
