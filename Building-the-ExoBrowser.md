@@ -103,3 +103,25 @@ To address the other issues, you'll want to modify your gypi file to not use the
 * `'linux_use_tcmalloc': 0`
 
 If you're still running into issues, you may want to take a look at the patches that come with the PKGBUILD. You can get the latest with: `yaourt -G chromium-dev`.
+
+## Build Script
+If you wish to do all of the above in one go, this script will automate that process. adjust it to your needs (ex. remove `--dest-cpu ia32` if on linux)
+```
+export GYP_GENERATORS='ninja'
+echo 'p' | svn ls https://src.chromium.org/chrome
+echo 'p' | svn ls https://sctp-refimpl.googlecode.com/svn/trunk
+echo 'p' | svn ls https://cld2.googlecode.com/svn/trunk
+mkdir chromium && cd chromium
+CHROMIUM_PATH=`pwd`
+git clone https://github.com/breach/exo_browser.git
+gclient config `cat exo_browser/DEPS/chromium.RELEASE`
+gclient sync
+gclient runhooks
+cd "$CHROMIUM_PATH/src" && mv ../exo_browser .
+cd "$CHROMIUM_PATH/src/third_party" && git clone -b exo_browser https://github.com/breach/node.git
+cd "$CHROMIUM_PATH/src/third_party/node" && git reset --hard `cat ../../exo_browser/DEPS/node_exo_browser.HEAD`
+cd "$CHROMIUM_PATH/src" && patch -p0 -i exo_browser/DEPS/chromium.patch
+cd "$CHROMIUM_PATH/src" && build/gyp_chromium exo_browser/exo_browser.gyp
+cd "$CHROMIUM_PATH/src/third_party/node" && ./configure --ninja --dest-cpu ia32
+cd "$CHROMIUM_PATH/src" && ninja -C out/Debug exo_browser -j8
+```
