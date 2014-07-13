@@ -108,6 +108,9 @@ If you're still running into issues, you may want to take a look at the patches 
 If you wish to do all of the above in one go, this script will automate that process. adjust it to your needs (ex. remove `--dest-cpu ia32` if on linux)
 ```
 export GYP_GENERATORS='ninja'
+if [ `uname` == 'Darwin' ]; then
+	export GYP_DEFINES=mac_sdk=10.8
+fi
 echo 'p' | svn ls https://src.chromium.org/chrome
 echo 'p' | svn ls https://sctp-refimpl.googlecode.com/svn/trunk
 echo 'p' | svn ls https://cld2.googlecode.com/svn/trunk
@@ -121,7 +124,16 @@ cd "$CHROMIUM_PATH/src" && mv ../exo_browser .
 cd "$CHROMIUM_PATH/src/third_party" && git clone -b exo_browser https://github.com/breach/node.git
 cd "$CHROMIUM_PATH/src/third_party/node" && git reset --hard `cat ../../exo_browser/DEPS/node_exo_browser.HEAD`
 cd "$CHROMIUM_PATH/src" && patch -p0 -i exo_browser/DEPS/chromium.patch
-cd "$CHROMIUM_PATH/src" && build/gyp_chromium exo_browser/exo_browser.gyp
-cd "$CHROMIUM_PATH/src/third_party/node" && ./configure --ninja --dest-cpu ia32
+cd "$CHROMIUM_PATH/src" && GYP_DEFINES=mac_sdk=10.7  build/gyp_chromium exo_browser/exo_browser.gyp
+if [ `uname` == 'Darwin' ]; then
+	# if you get compile errors with pyobjc, depending on your python installation (brew, ports, manual)
+	# some combination of these may be need to be run
+	# defaults write com.apple.versioner.python Prefer-32-Bit -bool yes
+	# sudo /usr/bin/easy_install -U pyobjc
+	# pip install pyobjc
+	cd "$CHROMIUM_PATH/src/third_party/node" && ./configure --ninja --dest-cpu ia32
+elif [ `uname` == 'Linux' ]; then
+	cd "$CHROMIUM_PATH/src/third_party/node" && ./configure --ninja
+fi
 cd "$CHROMIUM_PATH/src" && ninja -C out/Debug exo_browser -j8
 ```
