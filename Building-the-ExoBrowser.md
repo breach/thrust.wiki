@@ -105,7 +105,7 @@ To address the other issues, you'll want to modify your gypi file to not use the
 If you're still running into issues, you may want to take a look at the patches that come with the PKGBUILD. You can get the latest with: `yaourt -G chromium-dev`.
 
 ## Build Script
-If you wish to do all of the above in one go, this script will automate that process. adjust it to your needs (ex. remove `--dest-cpu ia32` if on linux)
+If you wish to do all of the above in one go, this script will automate that process.
 ```
 export GYP_GENERATORS='ninja'
 if [ `uname` == 'Darwin' ]; then
@@ -127,7 +127,7 @@ cd "$CHROMIUM_PATH/src" && patch -p0 -i exo_browser/DEPS/chromium.patch
 cd "$CHROMIUM_PATH/src" && GYP_DEFINES=mac_sdk=10.7  build/gyp_chromium exo_browser/exo_browser.gyp
 if [ `uname` == 'Darwin' ]; then
 	# if you get compile errors with pyobjc, depending on your python installation (brew, ports, manual)
-	# some combination of these may be need to be run
+	# some combination of these may be need to be run:
 	# defaults write com.apple.versioner.python Prefer-32-Bit -bool yes
 	# sudo /usr/bin/easy_install -U pyobjc
 	# pip install pyobjc
