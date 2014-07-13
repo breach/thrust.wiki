@@ -121,6 +121,7 @@ gclient config `cat exo_browser/DEPS/chromium.RELEASE`
 gclient sync
 gclient runhooks
 cd "$CHROMIUM_PATH/src" && mv ../exo_browser .
+cd "$CHROMIUM_PATH/src/exo_browser/shell" && npm install
 cd "$CHROMIUM_PATH/src/third_party" && git clone -b exo_browser https://github.com/breach/node.git
 cd "$CHROMIUM_PATH/src/third_party/node" && git reset --hard `cat ../../exo_browser/DEPS/node_exo_browser.HEAD`
 cd "$CHROMIUM_PATH/src" && patch -p0 -i exo_browser/DEPS/chromium.patch
@@ -136,4 +137,5 @@ elif [ `uname` == 'Linux' ]; then
 	cd "$CHROMIUM_PATH/src/third_party/node" && ./configure --ninja
 fi
 cd "$CHROMIUM_PATH/src" && ninja -C out/Debug exo_browser -j8
+echo "you may now 'open out/Debug/ExoBrowser.app'"
 ```
