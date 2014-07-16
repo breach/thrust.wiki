@@ -1,0 +1,6 @@
+- [ ] Plugin triggers (pdf viewer)
+- [ ] Inject JS/CSS in renderers + RPC
+- [ ] Basic authentication
+- [ ] HTML5 Permissions (geolocation, media capture)
+- [ ] URL Request header injection (Do Not Track)
+- [ ] URL Request proxying through local module (Tor support)
