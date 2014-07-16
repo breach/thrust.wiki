@@ -4,3 +4,5 @@
 - [ ] HTML5 Permissions (geolocation, media capture)
 - [ ] URL Request header injection (Do Not Track)
 - [ ] URL Request proxying through local module (Tor support)
+- [ ] SSL certificate exceptions (invalid cert)
+- [ ] Error pages
