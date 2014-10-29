@@ -6,4 +6,4 @@ List of API needed by various projects on Thrust: [Request for API](https://gith
 
 ### List of Thrust Users
 
-List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/)
+List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/List-of-Thrust-Users)
