@@ -102,7 +102,7 @@ npm install -g \
 - IRC Channel: #breach on Freenode
 
 ***
-## Roadmap
+## Features & Roadmap
 
 - [x] **window creation** create, show, close resize, minimize, maximize, ...
 - [x] **window events** close, blur, focus, unresponsive, crashed
