@@ -12,13 +12,17 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
 *Screenshot of Thrust one-line example running on each major platform.*
 
-- Language bindings
-  - NodeJS
-  - Go
-- Architecture
-- Community
-- Roadmap
-- Building Thrust from Sources
+- [Language bindings](https://github.com/breach/thrust/wiki#language-bindings)
+  - [NodeJS](https://github.com/breach/thrust/wiki#nodejs)
+  - [Go](https://github.com/breach/thrust/wiki#go)
+- [Architecture](https://github.com/breach/thrust/wiki#architecture)
+- [Community](https://github.com/breach/thrust/wiki#community)
+  - [Request for API](https://github.com/breach/thrust/wiki#request-for-api)
+  - [List of Thrust Users](https://github.com/breach/thrust/wiki#list-of-thrust-users)
+  - [Thrust 7.5k Contest](https://github.com/breach/thrust/wiki#thrust75k-contest)
+  - [Getting Involved](https://github.com/breach/thrust/wiki#getting-involved)
+- [Roadmap](https://github.com/breach/thrust/wiki#roadmap)
+- [Building Thrust from Sources](https://github.com/breach/thrust/wiki#building-thrust-from-sources)
 
 ***
 ## Language bindings
