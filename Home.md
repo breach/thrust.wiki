@@ -9,6 +9,8 @@ Thrust Application Framework
 
 Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
+__
+
 ## Language-specific Libraries
 
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
