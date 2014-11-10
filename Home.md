@@ -105,7 +105,7 @@ func main() {
                                   #
 ```
 
-The API reference as well as links to specific language bindings documentations are availble in the [docs/`](https://github.com/breach/thrust/tree/master/docs) directory.
+The API reference as well as links to specific language bindings documentations are availble in the [docs/](https://github.com/breach/thrust/tree/master/docs) directory.
 
 ***
 ## Community
