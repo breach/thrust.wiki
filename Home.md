@@ -1,7 +1,7 @@
 Thrust Application Framework
 ============================
 
-![Logo Thrust](http://i.imgur.com/H5BeBlK.png)
+![Logo Thrust](http://i.imgur.com/CfTBmNZ.png)
 
 **The `require`-able cross-platform native application framework based on Chromium's content module**
 
@@ -115,4 +115,3 @@ Build both the `Release` and `Debug` targets with the following commands:
 
 Note that `bootstrap.py` may take some time as it checks out `brightray` and
 downloads `libchromiumcontent` for your platform.
-
