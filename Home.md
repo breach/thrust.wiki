@@ -37,6 +37,10 @@ npm install -g \
 
 List of API needed by various projects on Thrust: [Request for API](https://github.com/breach/thrust/wiki/Request-for-API)
 
-#### List of Thrust Users 
+##### List of Thrust Users 
 
 List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/List-of-Thrust-Users)
+
+##### Thrust7.5k Contets
+
+7.5k max Browser implementation based on Thrust. *Coming soon* Ping dev@breach.cc if interested!
