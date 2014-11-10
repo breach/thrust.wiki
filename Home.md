@@ -10,7 +10,7 @@
 
 Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation
 
-### NodeJS
+#### NodeJS
 
 ```
 require('node-thrust')(function(err, api) { 
@@ -18,11 +18,17 @@ require('node-thrust')(function(err, api) {
 });
 ```
 
-#### Library
+##### Library
+
+node-thrust: https://github.com/breach/node-thrust
 
 ##### Examples
 
 [JankyBrowser](https://gist.github.com/morganrallen/f07f59802884bcdcad4a) by @morganrallen, the browser that fits in a gist: `npm install -g https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download`
+
+#### Go
+
+##### Library
 
 
 ### Request for API
