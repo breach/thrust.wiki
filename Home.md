@@ -11,6 +11,8 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 
 ## Binding libraries
 
+![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
+
 ### NodeJS
 
 ```
