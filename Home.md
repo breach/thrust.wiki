@@ -12,8 +12,11 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 ## Binding libraries
 
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
+*Screenshot of one-line example running on each major platform.*
 
 ### NodeJS
+
+##### One-line Example
 
 ```
 require('node-thrust')(function(err, api) { 
