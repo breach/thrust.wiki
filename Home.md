@@ -42,7 +42,7 @@ require('node-thrust')(function(err, api) {
 
 ##### Library
 
-- **node-thrust** [breach/node-thrust](https://github.com/miketheprogrammer/go-thrust)
+- **node-thrust** [breach/node-thrust](https://github.com/breach/node-thrust/https://github.com/miketheprogrammer/go-thrust)
 
 ##### Examples
 
@@ -53,9 +53,9 @@ npm install -g \
 ```
 
 ### Go
-
+- **go-thrust** [miketheprogrammer/go-thrust](https://github.com/miketheprogrammer/go-thrust)
 ##### Getting Started
-# First download with `go get -u github.com/miketheprogrammer/go-thrust/`
+# First download with go get -u github.com/miketheprogrammer/go-thrust/
 ```
 package main
 
