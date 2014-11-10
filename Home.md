@@ -6,6 +6,8 @@
 
 Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
+## Available Thrust bindings libraries
+
 ### NodeJS
 
 ```
@@ -31,7 +33,7 @@ npm install -g \
 ##### Library
 
 
-### Community
+## Community
 
 ##### Request for API
 
