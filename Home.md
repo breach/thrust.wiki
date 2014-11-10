@@ -10,8 +10,7 @@ Thrust Application Framework
 Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
 ***
-
-# Language-specific Libraries
+## Language-specific Libraries
 
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
 *Screenshot of Thrust one-line example running on each major platform.*
@@ -44,6 +43,7 @@ npm install -g \
 
 - **go-thrust**: [miketheprogrammer/go-thrust](https://github.com/miketheprogrammer/go-thrust)
 
+***
 ## Architecture
 
 ```
@@ -66,6 +66,7 @@ npm install -g \
                                   #
 ```
 
+***
 ## Community
 
 ##### Request for API
@@ -85,7 +86,7 @@ npm install -g \
 - Mailing list: [breach-dev@googlegroups.com](https://groups.google.com/d/forum/breach-dev)
 - IRC Channel: #breach on Freenode
 
-
+***
 ## Roadmap
 
 - [x] **window creation** create, show, close resize, minimize, maximize, ...
@@ -102,6 +103,7 @@ npm install -g \
 - [ ] **protocol** specific protocol reigstration (`fille://`, ...)
 - [ ] **proxy** enable traffic proxying (Tor, header injection, ...)
 
+***
 ## Building thrust
 
 You will generally don't need to build thrust yourself. A binary version of 
