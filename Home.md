@@ -12,6 +12,14 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
 *Screenshot of Thrust one-line example running on each major platform.*
 
+- Language bindings
+  - NodeJS
+  - Go
+- Architecture
+- Community
+- Roadmap
+- Building Thrust from Sources
+
 ***
 ## Language bindings
 
@@ -104,7 +112,7 @@ npm install -g \
 - [ ] **proxy** enable traffic proxying (Tor, header injection, ...)
 
 ***
-## Building thrust
+## Building Thrust from Sources
 
 You will generally don't need to build thrust yourself. A binary version of 
 thrust should be automatically fetched by the library you're reyling on at 
