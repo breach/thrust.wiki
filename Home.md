@@ -12,7 +12,7 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 
 ```
 require('node-thrust')(function(err, api) { 
-  api.window({ root_url: 'http://google.com' }).show() 
+  api.window({ root_url: 'https://github.com' }).show() 
 });
 ```
 
