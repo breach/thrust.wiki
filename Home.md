@@ -1,3 +1,8 @@
+## Thrust
+
+**Require-able cross-platform native application framework based on Chromium**
+*Thrust lets you build cross-platform native apps from the programming language of your choice*
+
 Welcome to the `thrust` wiki!
 
 ### Request for API
