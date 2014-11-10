@@ -34,10 +34,7 @@ npm install -g https://gist.github.com/morganrallen/f07f59802884bcdcad4a/downloa
 ##### Library
 
 
-### Request for API
+### Community
 
-List of API needed by various projects on Thrust: [Request for API](https://github.com/breach/thrust/wiki/Request-for-API)
-
-### List of Thrust Users
-
-List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/List-of-Thrust-Users)
+- **Request for API** List of API needed by various projects on Thrust: [Request for API](https://github.com/breach/thrust/wiki/Request-for-API)
+- **List of Thrust Users** List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/List-of-Thrust-Users)
