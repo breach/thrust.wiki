@@ -1,6 +1,8 @@
 Thrust Application Framework
 ============================
 
+![](http://i.imgur.com/lmJCVVX.png)
+
 **The `require`-able cross-platform native application framework based on Chromium's content module**
 
 *For the fist time, Thrust lets you distribute nodeJS, Go or Python cross-plaform GUI apps through their native package managers.*
