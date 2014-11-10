@@ -58,21 +58,20 @@ npm install -g \
 
 ##### Request for API
 
-List of API needed by various projects on Thrust: [Request for API](https://github.com/breach/thrust/wiki/Request-for-API)
+- List of API needed by various projects on Thrust: [Request for API](https://github.com/breach/thrust/wiki/Request-for-API)
 
 ##### List of Thrust Users 
 
-List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/List-of-Thrust-Users)
+- List of people relying on Thrust: [List of Thrust Users](https://github.com/breach/thrust/wiki/List-of-Thrust-Users)
 
-##### Thrust7.5k Contets
+##### Thrust7.5k Contest
 
-7.5k max Browser implementation based on Thrust. *Coming soon*. Ping dev@breach.cc if interested! (Credits to @morganrallen for the awesome idea) 
+- 7.5k max Browser implementation based on Thrust. *Coming soon*. Ping dev@breach.cc if interested! (Credits to @morganrallen for the awesome idea) 
 
 ##### Getting Involved
 
-Mailing list: [breach-dev@googlegroups.com](https://groups.google.com/d/forum/breach-dev)
-
-IRC Channel: #breach on Freenode
+- Mailing list: [breach-dev@googlegroups.com](https://groups.google.com/d/forum/breach-dev)
+- IRC Channel: #breach on Freenode
 
 
 ## Roadmap
