@@ -14,7 +14,7 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 
 Thrust will be powering the next versions of [Breach](http://breach.cc)
 
-To understand the power of Thrust, check out **JankyBrowser** by @morganrallen. The browser that fits in a [Gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a)
+To better understand what Thrust can do, check out **JankyBrowser** by @morganrallen. The browser that fits in a [Gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a)
 ```
 npm install -g \
   https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
