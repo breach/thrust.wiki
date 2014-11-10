@@ -14,6 +14,12 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 
 Thrust will be powering the next versions of [Breach](http://breach.cc)
 
+To understand the power of Thrust, check out **JankyBrowser** by @morganrallen. The browser that fits in a [Gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a)
+```
+npm install -g \
+  https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
+```
+
 #### Table of Contents
 - [Language bindings](https://github.com/breach/thrust/wiki#language-bindings)
   - [NodeJS](https://github.com/breach/thrust/wiki#nodejs)
@@ -43,14 +49,6 @@ require('node-thrust')(function(err, api) {
 ##### Library
 
 - **node-thrust** [breach/node-thrust](https://github.com/breach/node-thrust/https://github.com/miketheprogrammer/go-thrust)
-
-##### Examples
-
-- **JankyBrowser** by @morganrallen, the browser that fits in a [gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a)!
-```
-npm install -g \
-  https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
-```
 
 ### Go
 
