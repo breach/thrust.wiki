@@ -22,7 +22,8 @@ require('node-thrust')(function(err, api) {
 
 - **JankyBrowser** by @morganrallen, the browser that fits in a [gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a).
 ```
-npm install -g https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
+npm install -g \
+  https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
 ```
 
 ### Go
