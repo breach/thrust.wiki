@@ -20,7 +20,7 @@ require('node-thrust')(function(err, api) {
 
 #### Library
 
-#### Examples
+##### Examples
 
 [JankyBrowser](https://gist.github.com/morganrallen/f07f59802884bcdcad4a) by @morganrallen, the browser that fits in a gist: `npm install -g https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download`
 
