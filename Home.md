@@ -24,7 +24,7 @@ Thrust will be powering the next versions of [Breach](http://breach.cc)
   - [List of Thrust Users](https://github.com/breach/thrust/wiki#list-of-thrust-users)
   - [Thrust 7.5k Contest](https://github.com/breach/thrust/wiki#thrust75k-contest)
   - [Getting Involved](https://github.com/breach/thrust/wiki#getting-involved)
-- [Roadmap](https://github.com/breach/thrust/wiki#roadmap)
+- [Features & Roadmap](https://github.com/breach/thrust/wiki#features--roadmap)
 - [Building Thrust from Sources](https://github.com/breach/thrust/wiki#building-thrust-from-sources)
 
 ***
