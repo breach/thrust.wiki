@@ -18,7 +18,7 @@ Thrust will be powering the next versions of [Breach](http://breach.cc)
 - [Language bindings](https://github.com/breach/thrust/wiki#language-bindings)
   - [NodeJS](https://github.com/breach/thrust/wiki#nodejs)
   - [Go](https://github.com/breach/thrust/wiki#go)
-- [Architecture](https://github.com/breach/thrust/wiki#architecture)
+- [Architecture & Documentation](https://github.com/breach/thrust/wiki#architecture--documentation)
 - [Community](https://github.com/breach/thrust/wiki#community)
   - [Request for API](https://github.com/breach/thrust/wiki#request-for-api)
   - [List of Thrust Users](https://github.com/breach/thrust/wiki#list-of-thrust-users)
@@ -83,7 +83,7 @@ func main() {
 - **go-thrust**: [miketheprogrammer/go-thrust](https://github.com/miketheprogrammer/go-thrust)
 
 ***
-## Architecture
+## Architecture & Documentation
 
 ```
 [Thurst Architecture]
@@ -104,6 +104,8 @@ func main() {
 +------------+ +--------------+   #     +-----------------------+    |
                                   #
 ```
+
+The API reference as well as links to specific language bindings documentations are availble in the [docs/`](https://github.com/breach/thrust/tree/master/docs) directory.
 
 ***
 ## Community
