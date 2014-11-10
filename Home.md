@@ -1,4 +1,4 @@
-# Thrust Application FrameworNodeJS
+# Thrust Application Framewor
 
 **`require`-able cross-platform native application framework based on Chromium's content module**
 
@@ -20,11 +20,14 @@ require('node-thrust')(function(err, api) {
 
 ##### Library
 
-node-thrust: https://github.com/breach/node-thrust
+- **node-thrust** https://github.com/breach/node-thrust
 
 ##### Examples
 
-[JankyBrowser](https://gist.github.com/morganrallen/f07f59802884bcdcad4a) by @morganrallen, the browser that fits in a gist: `npm install -g https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download`
+- **JankyBrowser** by @morganrallen, the browser that fits in a [gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a).
+```
+npm install -g https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
+```
 
 ### Go
 
