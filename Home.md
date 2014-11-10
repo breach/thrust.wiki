@@ -5,7 +5,7 @@ Thrust Application Framework
 
 *For the fist time, Thrust lets you distribute nodeJS, Go or Python cross-plaform GUI apps through their native package managers.*
 
-![Logo Thrust](http://i.imgur.com/lmJCVVX.png)
+![Logo Thrust](http://i.imgur.com/H5BeBlK.png)
 
 Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
