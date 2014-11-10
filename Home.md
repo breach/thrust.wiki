@@ -67,3 +67,47 @@ List of people relying on Thrust: [List of Thrust Users](https://github.com/brea
 ##### Thrust7.5k Contets
 
 7.5k max Browser implementation based on Thrust. *Coming soon*. Ping dev@breach.cc if interested! (Credits to @morganrallen for the awesome idea) 
+
+##### Getting Involved
+
+- Mailing list: [breach-dev@googlegroups.com](https://groups.google.com/d/forum/breach-dev)
+- IRC Channel: #breach on Freenode
+
+
+## Roadmap
+
+- [x] **window creation** create, show, close resize, minimize, maximize, ...
+- [x] **window events** close, blur, focus, unresponsive, crashed
+- [x] **cross-platform** equivalent support on `MacOSX`, `Windows` and `Linux`
+- [x] **sessions** off the record, custom storage path, custom cookie store
+- [x] **kiosk** kiosk mode
+- [x] **application menu** global application menu (MacOSX, X11/Unity)
+- [x] **webview** webview tag (secure navigation, tabs management)
+- [x] **frameless** frameless window and draggable regions
+- [ ] **python** python bindings library
+- [ ] **tray icon** tray icon native integration
+- [ ] **remote** thrust specific IPC mechanism for client/server communication
+- [ ] **protocol** specific protocol reigstration (`fille://`, ...)
+- [ ] **proxy** enable traffic proxying (Tor, header injection, ...)
+
+## Building thrust
+
+You will generally don't need to build thrust yourself. A binary version of 
+thrust should be automatically fetched by the library you're reyling on at 
+installation.
+
+To build thrust, you'll need to have `python 2.7.x` and `git` installed. You can 
+then boostrap the project with:
+```
+./scripts/boostrap.py                                
+```
+
+Build both the `Release` and `Debug` targets with the following commands:
+```
+./scripts/update.py
+./scripts/build.py
+```
+
+Note that `bootstrap.py` may take some time as it checks out `brightray` and
+downloads `libchromiumcontent` for your platform.
+
