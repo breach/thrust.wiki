@@ -71,6 +71,7 @@ List of people relying on Thrust: [List of Thrust Users](https://github.com/brea
 ##### Getting Involved
 
 Mailing list: [breach-dev@googlegroups.com](https://groups.google.com/d/forum/breach-dev)
+
 IRC Channel: #breach on Freenode
 
 
