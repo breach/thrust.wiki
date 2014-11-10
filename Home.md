@@ -53,7 +53,7 @@ npm install -g \
 ```
 
 ### Go
-- **go-thrust** [miketheprogrammer/go-thrust](https://github.com/miketheprogrammer/go-thrust)
+
 ##### Getting Started
 # First download with go get -u github.com/miketheprogrammer/go-thrust/
 ```
