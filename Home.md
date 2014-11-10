@@ -10,7 +10,7 @@ Thrust Application Framework
 Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
-*Screenshot of Thrust one-line example running on each major platform.*
+*Screenshot of Thrust Getting Started example running on each major platform.*
 
 Thrust will be powering the next versions of [Breach](http://breach.cc)
 
@@ -32,11 +32,11 @@ Thrust will be powering the next versions of [Breach](http://breach.cc)
 
 ### NodeJS
 
-##### One-line Example
+##### Getting Started
 
 ```
 require('node-thrust')(function(err, api) { 
-  api.window({ root_url: 'https://github.com' }).show() 
+  api.window({ root_url: 'https://breach.cc' }).show();
 });
 ```
 
@@ -54,7 +54,7 @@ npm install -g \
 
 ### Go
 
-##### One-line Example
+##### Getting Started
 
 ```
 package main
