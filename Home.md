@@ -20,7 +20,7 @@ require('node-thrust')(function(err, api) {
 
 ##### Examples
 
-- **JankyBrowser** by @morganrallen, the browser that fits in a [gist]! (only 6k) (https://gist.github.com/morganrallen/f07f59802884bcdcad4a).
+- **JankyBrowser** by @morganrallen, the browser that fits in a [gist](https://gist.github.com/morganrallen/f07f59802884bcdcad4a) (only 6k)!
 ```
 npm install -g \
   https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
