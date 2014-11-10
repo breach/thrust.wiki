@@ -1,4 +1,4 @@
-# Thrust Application Framewor
+# Thrust Application Framework
 
 **The `require`-able cross-platform native application framework based on Chromium's content module**
 
