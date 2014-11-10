@@ -43,4 +43,4 @@ List of people relying on Thrust: [List of Thrust Users](https://github.com/brea
 
 ##### Thrust7.5k Contets
 
-7.5k max Browser implementation based on Thrust. *Coming soon*. Ping dev@breach.cc if interested!
+7.5k max Browser implementation based on Thrust. *Coming soon*. Ping dev@breach.cc if interested! (Credits to @morganrallen for the awesome idea) 
