@@ -55,7 +55,7 @@ npm install -g \
 ### Go
 
 ##### Getting Started
-
+# First download with `go get -u github.com/miketheprogrammer/go-thrust/`
 ```
 package main
 
