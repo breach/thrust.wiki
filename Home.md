@@ -18,8 +18,6 @@ npm install -g \
   https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
 ```
 
-Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
-
 #### Table of Contents
 - [Language bindings](https://github.com/breach/thrust/wiki#language-bindings)
   - [NodeJS](https://github.com/breach/thrust/wiki#nodejs)
@@ -35,6 +33,8 @@ Thrust's binary distribution exposes its API on the standard IO and language spe
 
 ***
 ## Language bindings
+
+Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
 ### NodeJS
 
