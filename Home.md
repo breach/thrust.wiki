@@ -48,7 +48,7 @@ require('node-thrust')(function(err, api) {
 
 ##### Library
 
-- **node-thrust** [breach/node-thrust](https://github.com/breach/node-thrust/https://github.com/miketheprogrammer/go-thrust)
+- **node-thrust** [breach/node-thrust](https://github.com/breach/node-thrust/)
 
 ### Go
 
