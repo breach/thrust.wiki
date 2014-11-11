@@ -40,6 +40,8 @@ npm install -g \
 
 ##### Getting Started
 
+First install with `npm install node-thrust`
+
 ```
 require('node-thrust')(function(err, api) { 
   api.window({ root_url: 'https://breach.cc' }).show();
@@ -54,7 +56,7 @@ require('node-thrust')(function(err, api) {
 
 ##### Getting Started
 
-First download with go get -u github.com/miketheprogrammer/go-thrust/
+First download with `go get -u github.com/miketheprogrammer/go-thrust/`
 
 ```
 package main
