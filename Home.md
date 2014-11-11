@@ -22,8 +22,8 @@ npm install -g \
 - [Language bindings](https://github.com/breach/thrust/wiki#language-bindings)
   - [NodeJS](https://github.com/breach/thrust/wiki#nodejs)
   - [Go](https://github.com/breach/thrust/wiki#go)
-- [Architecture](https://github.com/breach/thrust/wiki#architecture)
 - [API Reference](https://github.com/breach/thrust/wiki#api-reference)
+- [Architecture](https://github.com/breach/thrust/wiki#architecture)
 - [Community](https://github.com/breach/thrust/wiki#community)
   - [Request for API](https://github.com/breach/thrust/wiki#request-for-api)
   - [List of Thrust Users](https://github.com/breach/thrust/wiki#list-of-thrust-users)
@@ -84,6 +84,11 @@ func main() {
 - **go-thrust**: [miketheprogrammer/go-thrust](https://github.com/miketheprogrammer/go-thrust)
 
 ***
+## API Reference
+
+The API reference as well as links to specific language bindings documentations are availble in the [docs/](https://github.com/breach/thrust/tree/master/docs) directory.
+
+***
 ## Architecture
 
 ```
@@ -105,10 +110,6 @@ func main() {
 +------------+ +--------------+   #     +-----------------------+    |
                                   #
 ```
-
-## API Reference
-
-The API reference as well as links to specific language bindings documentations are availble in the [docs/](https://github.com/breach/thrust/tree/master/docs) directory.
 
 ***
 ## Community
