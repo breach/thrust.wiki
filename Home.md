@@ -7,8 +7,6 @@ Thrust Application Framework
 
 *Thrust lets you distribute nodeJS, Go or Python cross-plaform GUI apps (MacOSX, Windows, Linux) through their native package managers.*
 
-Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
-
 ![Cross-Platform Screenshots](http://i.imgur.com/7K98jyW.png)
 *Screenshot of Thrust Getting Started example running on each major platform.*
 
@@ -19,6 +17,8 @@ To better understand what Thrust can do, check out **JankyBrowser** by @morganra
 npm install -g \
   https://gist.github.com/morganrallen/f07f59802884bcdcad4a/download
 ```
+
+Thrust's binary distribution exposes its API on the standard IO and language specific library packages automatically download the binary distribution at installation. It is based on Chromium's content module and uses web-pages as its GUI.
 
 #### Table of Contents
 - [Language bindings](https://github.com/breach/thrust/wiki#language-bindings)
