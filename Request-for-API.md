@@ -6,3 +6,4 @@
 - [ ] URL Request proxying through local module (Tor support)
 - [ ] SSL certificate exceptions (invalid cert)
 - [ ] Error pages
+- [ ] Search in page with control-f
