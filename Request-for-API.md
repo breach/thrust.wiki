@@ -7,3 +7,4 @@
 - [ ] SSL certificate exceptions (invalid cert)
 - [ ] Error pages
 - [ ] Search in page with control-f
+- [ ] Auto-completion API. If it already exists, a simple example program. I want to implement a GUI text editor using go and this will come in handy.
